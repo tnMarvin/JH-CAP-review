@@ -1,0 +1,2129 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>國中自然會考：互動盲測心智圖 × 111～115 關鍵字破題大禮包</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    /* =========================================================
+       雙主題色彩系統：日間書房筆記風（預設）＋ 夜間護眼模式
+       ========================================================= */
+    :root {
+      --bg: #FAF8F5;
+      --bg-soft: #F3EFE8;
+      --card: #FFFFFF;
+      --card-hover: #FDFBF7;
+      --border: #E5E0D8;
+      --border-strong: #D0C8BC;
+      --primary: #1E3A5F;
+      --primary-soft: #EBF1F8;
+      --primary-text: #FFFFFF;
+      --accent: #2563EB;
+      --text: #1E293B;
+      --text-secondary: #475569;
+      --text-muted: #64748B;
+      --kw-text: #DC2626;
+      --kw-bg: #FEE2E2;
+      --kw-border: #FCA5A5;
+      --blind: #EA580C;
+      --blind-bg: #FFF7ED;
+      --blind-border: #FDBA74;
+      --known: #15803D;
+      --known-bg: #F0FDF4;
+      --known-border: #86EFAC;
+      --danger: #DC2626;
+      --danger-bg: #FEF2F2;
+      --danger-border: #FECACA;
+      --amber: #B45309;
+      --amber-bg: #FFFBEB;
+      --amber-border: #FCD34D;
+      --shadow-sm: 0 1px 3px rgba(30, 58, 95, 0.06);
+      --shadow-md: 0 6px 20px rgba(30, 58, 95, 0.08);
+      --shadow-lg: 0 14px 36px rgba(15, 23, 42, 0.14);
+      --img-filter: none;
+    }
+
+    html.dark {
+      --bg: #0F172A;
+      --bg-soft: #162033;
+      --card: #1E293B;
+      --card-hover: #243247;
+      --border: #334155;
+      --border-strong: #475569;
+      --primary: #38BDF8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --primary-text: #0F172A;
+      --accent: #38BDF8;
+      --text: #F1F5F9;
+      --text-secondary: #CBD5E1;
+      --text-muted: #94A3B8;
+      --kw-text: #FCA5A5;
+      --kw-bg: rgba(220, 38, 38, 0.24);
+      --kw-border: rgba(248, 113, 113, 0.65);
+      --blind: #FB923C;
+      --blind-bg: rgba(234, 88, 12, 0.18);
+      --blind-border: rgba(251, 146, 60, 0.55);
+      --known: #4ADE80;
+      --known-bg: rgba(21, 128, 61, 0.22);
+      --known-border: rgba(74, 222, 128, 0.5);
+      --danger: #F87171;
+      --danger-bg: rgba(220, 38, 38, 0.18);
+      --danger-border: rgba(248, 113, 113, 0.45);
+      --amber: #FBBF24;
+      --amber-bg: rgba(245, 158, 11, 0.15);
+      --amber-border: rgba(251, 191, 36, 0.45);
+      --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.36);
+      --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.55);
+      --img-filter: brightness(0.92);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      transition: font-size 0.2s ease;
+    }
+    html.large-text { font-size: 18.4px; } /* 1.15x 大字模式 */
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'Microsoft JhengHei', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    button, select, input, textarea { font-family: inherit; }
+    button { cursor: pointer; }
+    .hidden { display: none !important; }
+
+    /* 容器與通用排版 */
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    /* 頂部固定導覽列 */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.75rem 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      cursor: pointer;
+    }
+    .brand-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 0.75rem;
+      background: var(--primary);
+      color: var(--primary-text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+    .brand-title {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 900;
+      color: var(--primary);
+      line-height: 1.25;
+    }
+    .brand-sub {
+      margin: 0;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    /* 膠囊與按鈕 */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--text-secondary);
+    }
+    .pill-known { background: var(--known-bg); color: var(--known); border-color: var(--known-border); }
+    .pill-blind { background: var(--blind-bg); color: var(--blind); border-color: var(--blind-border); }
+    .pill-amber { background: var(--amber-bg); color: var(--amber); border-color: var(--amber-border); }
+    .pill-primary { background: var(--primary-soft); color: var(--primary); border-color: transparent; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      padding: 0.45rem 0.85rem;
+      border-radius: 0.7rem;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 700;
+      transition: all 0.18s ease;
+    }
+    .btn:hover { background: var(--bg-soft); border-color: var(--border-strong); }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--primary-text);
+      border-color: var(--primary);
+    }
+    .btn-primary:hover { filter: brightness(1.08); background: var(--primary); }
+    .btn-blind {
+      background: var(--blind-bg);
+      color: var(--blind);
+      border-color: var(--blind-border);
+    }
+    .btn-blind.active {
+      background: var(--blind);
+      color: #FFFFFF;
+      border-color: var(--blind);
+    }
+    .btn-known {
+      background: var(--known-bg);
+      color: var(--known);
+      border-color: var(--known-border);
+    }
+    .btn-known.active {
+      background: var(--known);
+      color: #FFFFFF;
+      border-color: var(--known);
+    }
+    .btn-amber {
+      background: var(--amber-bg);
+      color: var(--amber);
+      border-color: var(--amber-border);
+    }
+    .btn-amber.active {
+      background: #D97706;
+      color: #FFFFFF;
+      border-color: #D97706;
+    }
+    .btn-danger {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: var(--danger-border);
+    }
+    .btn-danger:hover { background: var(--danger); color: #FFFFFF; }
+    .btn-sm { padding: 0.35rem 0.65rem; font-size: 0.76rem; }
+
+    /* 主內容區 */
+    main { flex: 1; padding: 1.25rem 0 2.5rem; }
+
+    /* 卡片基礎 */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* 第一層：大廳儀表板 */
+    .hero-panel {
+      padding: 1.25rem 1.35rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.75rem;
+    }
+    .stat-box {
+      padding: 0.85rem 1rem;
+      border-radius: 0.85rem;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+    }
+    .stat-label { font-size: 0.76rem; color: var(--text-muted); font-weight: 700; }
+    .stat-val { font-size: 1.35rem; font-weight: 900; margin-top: 0.15rem; color: var(--primary); }
+    .stat-val.known { color: var(--known); }
+    .stat-val.blind { color: var(--blind); }
+
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+    }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+
+    /* 考前急救站 Top 5 橫向卡片 */
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin: 1.4rem 0 0.75rem;
+    }
+    .section-title {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 900;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .top5-scroll {
+      display: flex;
+      gap: 0.85rem;
+      overflow-x: auto;
+      padding-bottom: 0.5rem;
+      scroll-snap-type: x mandatory;
+    }
+    .top5-card {
+      flex: 0 0 220px;
+      scroll-snap-align: start;
+      padding: 1rem;
+      border-radius: 1rem;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.6rem;
+      text-align: left;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+    .top5-card:hover { transform: translateY(-2px); border-color: var(--primary); }
+    .top5-rank {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.72rem;
+      font-weight: 900;
+      color: var(--blind);
+      background: var(--blind-bg);
+      border: 1px solid var(--blind-border);
+      padding: 0.15rem 0.55rem;
+      border-radius: 9999px;
+      width: fit-content;
+    }
+
+    /* 學期頁籤與 25 單元網格 */
+    .sem-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .sem-tab {
+      padding: 0.38rem 0.85rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 800;
+      transition: all 0.15s ease;
+    }
+    .sem-tab.active {
+      background: var(--primary);
+      color: var(--primary-text);
+      border-color: var(--primary);
+    }
+    .chapter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 0.85rem;
+    }
+    .chapter-card {
+      padding: 1rem 1.05rem;
+      border-radius: 1rem;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.65rem;
+      text-align: left;
+      transition: all 0.18s ease;
+    }
+    .chapter-card.ready {
+      border-color: var(--primary);
+      box-shadow: var(--shadow-md);
+    }
+    .chapter-card.ready:hover { transform: translateY(-2px); background: var(--card-hover); }
+    .chapter-card.locked {
+      opacity: 0.72;
+      background: var(--bg-soft);
+    }
+    .chapter-card.locked:hover { opacity: 0.88; }
+    .chapter-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.74rem;
+      font-weight: 800;
+    }
+    .chapter-name {
+      font-size: 0.98rem;
+      font-weight: 900;
+      color: var(--text);
+      line-height: 1.35;
+    }
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      border-radius: 9999px;
+      background: var(--bg-soft);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--known);
+      border-radius: 9999px;
+      transition: width 0.3s ease;
+    }
+
+    /* 第二層：單章複習室 */
+    .chapter-topbar {
+      padding: 1rem 1.15rem;
+      margin-bottom: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .chapter-nav-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+    .chapter-select {
+      padding: 0.42rem 0.75rem;
+      border-radius: 0.65rem;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-soft);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 800;
+      max-width: 100%;
+    }
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      padding: 0.35rem;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 0.9rem;
+    }
+    .mode-tab {
+      padding: 0.6rem 0.8rem;
+      border-radius: 0.68rem;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      font-weight: 900;
+      transition: all 0.18s ease;
+    }
+    .mode-tab.active {
+      background: var(--primary);
+      color: var(--primary-text);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* 心智圖區 */
+    .chapter-banner {
+      text-align: center;
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1.15rem;
+      border: 2px solid var(--primary);
+      background: var(--card);
+    }
+    .chapter-banner h2 {
+      margin: 0.35rem 0 0.25rem;
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--primary);
+    }
+    .mindmap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1rem;
+    }
+    .section-card {
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .section-card-head {
+      padding: 0.85rem 1rem;
+      background: var(--primary-soft);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .section-card-title {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 900;
+      color: var(--primary);
+    }
+    .section-card-body {
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    /* 心智圖三階段節點 */
+    .node-stage0 {
+      border: 2px dashed var(--border-strong);
+      background: var(--bg-soft);
+      border-radius: 0.85rem;
+      padding: 0.9rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .node-stage0:hover { border-color: var(--primary); background: var(--primary-soft); }
+
+    .node-stage1 {
+      border: 2px solid var(--amber-border);
+      background: var(--amber-bg);
+      border-radius: 0.85rem;
+      padding: 0.95rem 1rem;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .node-stage1:hover { filter: brightness(0.98); }
+
+    .node-stage2 {
+      border: 2px solid var(--border);
+      background: var(--card);
+      border-radius: 0.85rem;
+      padding: 0.95rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .node-stage2.status-known { border-color: var(--known); }
+    .node-stage2.status-blind { border-color: var(--blind); }
+    .trap-box {
+      padding: 0.65rem 0.8rem;
+      border-radius: 0.65rem;
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      color: var(--danger);
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+    .self-eval-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      padding-top: 0.25rem;
+    }
+
+    @keyframes pulseBorder {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(30, 58, 95, 0); }
+      50% { box-shadow: 0 0 0 6px rgba(234, 88, 12, 0.35); }
+    }
+    .highlight-pulse { animation: pulseBorder 0.8s ease 2; }
+
+    /* 會考真題區 */
+    .filter-bar {
+      padding: 0.85rem 1rem;
+      margin-bottom: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+    .quiz-list { display: flex; flex-direction: column; gap: 1.25rem; }
+    .quiz-card {
+      padding: 1.15rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+    .quiz-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding-bottom: 0.7rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .quiz-id-title {
+      font-size: 1.12rem;
+      font-weight: 900;
+      color: var(--primary);
+    }
+
+    /* 原題 300 DPI 圖片容器（夜間護眼柔化） */
+    .exam-img-frame {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 0.85rem;
+      padding: 0.65rem;
+      text-align: center;
+      cursor: zoom-in;
+      position: relative;
+      overflow: hidden;
+    }
+    .exam-img-frame img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 0.45rem;
+      filter: var(--img-filter);
+      transition: transform 0.2s ease;
+    }
+    .exam-img-caption {
+      margin-top: 0.4rem;
+      font-size: 0.74rem;
+      color: #64748B;
+      font-weight: 700;
+    }
+
+    /* 作答選項 A B C D */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.55rem;
+    }
+    @media (max-width: 560px) {
+      .options-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .opt-btn {
+      padding: 0.7rem 0.6rem;
+      border-radius: 0.75rem;
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-soft);
+      color: var(--text);
+      font-size: 0.92rem;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      transition: all 0.16s ease;
+    }
+    .opt-btn:hover { border-color: var(--primary); background: var(--primary-soft); }
+    .opt-btn.correct {
+      background: var(--known-bg);
+      border-color: var(--known);
+      color: var(--known);
+    }
+    .opt-btn.wrong {
+      background: var(--danger-bg);
+      border-color: var(--danger);
+      color: var(--danger);
+    }
+
+    /* 關鍵字透視鏡區 */
+    .xray-panel {
+      padding: 0.95rem 1.05rem;
+      border-radius: 0.85rem;
+      background: var(--amber-bg);
+      border: 1.5px solid var(--amber-border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .kw-list { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .kw-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.2rem 0.6rem;
+      border-radius: 0.45rem;
+      background: var(--kw-bg);
+      color: var(--kw-text);
+      border: 1px solid var(--kw-border);
+      font-size: 0.82rem;
+      font-weight: 800;
+    }
+
+    /* 全國選答率橫條圖 */
+    .stats-panel {
+      padding: 0.95rem 1.05rem;
+      border-radius: 0.85rem;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .bar-row { display: flex; flex-direction: column; gap: 0.2rem; }
+    .bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .bar-track {
+      width: 100%;
+      height: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 9999px;
+      overflow: hidden;
+    }
+    .bar-fill { height: 100%; border-radius: 9999px; background: var(--text-muted); }
+    .bar-fill.is-ans { background: var(--known); }
+    .bar-fill.is-trap { background: var(--danger); }
+
+    .textbook-ref-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.45rem 0.75rem;
+      border-radius: 0.6rem;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 800;
+      width: fit-content;
+    }
+
+    /* 彈窗與燈箱 */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(3px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 1.1rem;
+      width: 100%;
+      max-width: 720px;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+    .modal-box.narrow { max-width: 480px; }
+    .modal-head {
+      padding: 0.9rem 1.15rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .modal-head h3 { margin: 0; font-size: 1.02rem; font-weight: 900; color: var(--primary); }
+    .modal-body { padding: 1.05rem 1.15rem; overflow-y: auto; flex: 1; }
+    .modal-foot {
+      padding: 0.85rem 1.15rem;
+      border-top: 1px solid var(--border);
+      background: var(--bg-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .lightbox-box {
+      max-width: 94vw;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .lightbox-img-wrap {
+      background: #FFFFFF;
+      padding: 0.6rem;
+      border-radius: 0.85rem;
+      max-height: 82vh;
+      overflow: auto;
+      box-shadow: var(--shadow-lg);
+    }
+    .lightbox-img-wrap img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .form-input, .form-textarea {
+      width: 100%;
+      padding: 0.6rem 0.8rem;
+      border-radius: 0.65rem;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-soft);
+      color: var(--text);
+      font-size: 0.86rem;
+    }
+    .form-textarea { resize: vertical; line-height: 1.55; }
+
+    /* Toast */
+    #toast-container {
+      position: fixed;
+      right: 1.1rem;
+      bottom: 1.1rem;
+      z-index: 90;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      pointer-events: none;
+    }
+    .toast {
+      padding: 0.6rem 1rem;
+      border-radius: 0.75rem;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      background: var(--primary);
+      box-shadow: var(--shadow-md);
+      transition: opacity 0.25s ease;
+    }
+    .toast.success { background: #15803D; }
+    .toast.error { background: #DC2626; }
+    .toast.info { background: #1E3A5F; }
+
+    /* 頁尾 */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 1rem 0;
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      background: var(--card);
+    }
+
+    /* A4 專屬列印樣式：白底黑字盲區急救單 */
+    #print-sheet { display: none; }
+    @media print {
+      @page { size: A4; margin: 14mm; }
+      html, body {
+        background: #FFFFFF !important;
+        color: #111827 !important;
+        font-size: 11pt !important;
+      }
+      .no-print { display: none !important; }
+      #print-sheet {
+        display: block !important;
+        width: 100% !important;
+        background: #FFFFFF !important;
+        color: #111827 !important;
+      }
+      .print-card {
+        border: 1px solid #CBD5E1 !important;
+        border-radius: 8px !important;
+        padding: 10px 12px !important;
+        margin-bottom: 10px !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+      .print-alert {
+        background: #FEF2F2 !important;
+        border-left: 3px solid #DC2626 !important;
+        padding: 6px 8px !important;
+        margin-top: 6px !important;
+        color: #991B1B !important;
+      }
+      .print-kw {
+        background: #FFFBEB !important;
+        border-left: 3px solid #D97706 !important;
+        padding: 6px 8px !important;
+        margin-top: 6px !important;
+        color: #78350F !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="toast-container" class="no-print"></div>
+
+  <!-- 頂部導覽列 -->
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <div class="brand" onclick="goLobby()" title="回到總覽大廳">
+        <div class="brand-icon">🧭</div>
+        <div>
+          <h1 class="brand-title">國中自然會考大禮包</h1>
+          <p class="brand-sub">互動盲測心智圖 × 111～115 關鍵字破題</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <span id="autosave-badge" class="pill pill-known">💾 已自動儲存</span>
+        <button id="btn-large-text" class="btn btn-sm" onclick="toggleLargeText()">🔍 大字模式</button>
+        <button id="btn-theme" class="btn btn-sm" onclick="toggleTheme()">🌙 夜間模式</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container no-print">
+    <!-- =========================================================
+         第一層：總覽大廳
+         ========================================================= -->
+    <section id="view-lobby">
+      <div class="card hero-panel">
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-label">✅ 全站已掌握考點</div>
+            <div id="lobby-stat-known" class="stat-val known">0 個</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">🔴 待消滅紅燈盲區</div>
+            <div id="lobby-stat-blind" class="stat-val blind">0 個</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">⚡ 會考真題進度</div>
+            <div id="lobby-stat-quiz" class="stat-val">0 題（錯題／收藏 0）</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">📚 已開放單元</div>
+            <div id="lobby-stat-unlocked" class="stat-val">1 / 25 單元</div>
+          </div>
+        </div>
+
+        <div class="toolbar-row">
+          <div style="font-size:0.82rem; color:var(--text-secondary); font-weight:700;">
+            💡 先做盲測找盲區，再練 111～115 會考原題，考前直接匯出專屬急救單！
+          </div>
+          <div class="btn-group">
+            <button id="btn-lobby-rescue" class="btn btn-primary" onclick="openRescueModal(false)">📄 匯出盲區急救單</button>
+            <button id="btn-lobby-share" class="btn btn-amber" onclick="openShareModal()">✉️ 打包寄信 / LINE</button>
+            <button id="btn-lobby-backup" class="btn" onclick="openBackupModal()">💾 進度備份 (.json)</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 置頂：考前急救站 Top 5 -->
+      <div class="section-head">
+        <h2 class="section-title">🔥 考前急救站（Top 5 超級大章）</h2>
+        <span class="pill pill-blind">近五年出題最密集單元</span>
+      </div>
+      <div id="top5-container" class="top5-scroll"></div>
+
+      <!-- 全部 25 單元清單 -->
+      <div class="section-head">
+        <h2 class="section-title">📚 全冊 25 單元總覽</h2>
+        <div id="semester-tabs" class="sem-tabs"></div>
+      </div>
+      <div id="chapter-grid" class="chapter-grid"></div>
+    </section>
+
+    <!-- =========================================================
+         第二層：單章複習室
+         ========================================================= -->
+    <section id="view-chapter" class="hidden">
+      <div class="card chapter-topbar">
+        <div class="chapter-nav-row">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.55rem;">
+            <button id="btn-back-lobby" class="btn btn-primary" onclick="goLobby()">← 回大廳</button>
+            <select id="chapter-switcher" class="chapter-select" onchange="onChapterSwitch(this.value)" aria-label="章節快速切換"></select>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:0.4rem;">
+            <span id="ch-stat-known" class="pill pill-known">✅ 0 / 0 已掌握</span>
+            <span id="ch-stat-blind" class="pill pill-blind">🔴 0 盲區</span>
+            <span id="ch-stat-quiz" class="pill pill-amber">⚡ 0 / 0 已作答</span>
+          </div>
+        </div>
+
+        <div class="toolbar-row">
+          <div class="btn-group">
+            <button id="btn-blind-filter" class="btn btn-blind btn-sm" onclick="toggleBlindFilter()">🔴 只看紅燈盲區</button>
+            <button id="btn-reveal-all" class="btn btn-sm" onclick="revealAllCurrentNodes()">👁️ 一鍵展開考點</button>
+            <button id="btn-reset-chapter" class="btn btn-danger btn-sm" onclick="openResetModal()">🙈 重置本章</button>
+          </div>
+          <div class="btn-group">
+            <button id="btn-ch-rescue" class="btn btn-primary btn-sm" onclick="openRescueModal(false)">📄 匯出急救單</button>
+            <button id="btn-ch-share" class="btn btn-amber btn-sm" onclick="openShareModal()">✉️ 寄信 / LINE</button>
+            <button id="btn-ch-backup" class="btn btn-sm" onclick="openBackupModal()">💾 進度備份</button>
+          </div>
+        </div>
+
+        <div class="mode-tabs">
+          <button id="tab-mindmap-btn" class="mode-tab active" onclick="switchChapterTab('mindmap')">🧠 盲測心智圖</button>
+          <button id="tab-quiz-btn" class="mode-tab" onclick="switchChapterTab('quiz')">⚡ 111～115 會考真題</button>
+        </div>
+      </div>
+
+      <!-- 分頁 1：盲測心智圖 -->
+      <div id="panel-mindmap">
+        <div id="chapter-banner" class="card chapter-banner"></div>
+        <div id="mindmap-grid" class="mindmap-grid"></div>
+      </div>
+
+      <!-- 分頁 2：會考真題 -->
+      <div id="panel-quiz" class="hidden">
+        <div class="card filter-bar">
+          <div id="quiz-section-filters" class="btn-group"></div>
+          <div id="quiz-count-label" style="font-size:0.82rem; font-weight:800; color:var(--text-muted);"></div>
+        </div>
+        <div id="quiz-list" class="quiz-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container">
+      國中自然會考：互動盲測心智圖 × 111～115 關鍵字破題大禮包（學生公開版）｜資料來源：師大心測中心歷屆會考自然科試題分析
+    </div>
+  </footer>
+
+  <!-- A4 專屬列印區 -->
+  <div id="print-sheet"></div>
+
+  <!-- 彈窗 1：匯出盲區急救單 -->
+  <div id="modal-rescue" class="modal-backdrop no-print hidden" onclick="backdropClose(event, 'modal-rescue')">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="rescue-title">📄 個人考前盲區急救單預覽</h3>
+        <button class="btn btn-sm" onclick="closeModal('modal-rescue')">✕</button>
+      </div>
+      <div id="rescue-body" class="modal-body"></div>
+      <div class="modal-foot">
+        <button id="btn-toggle-export-scope" class="btn btn-sm" onclick="toggleExportScope()">📚 改為匯出全章精華</button>
+        <div class="btn-group">
+          <button class="btn btn-amber btn-sm" onclick="downloadRescueTxt()">⬇️ 下載 .txt 純文字檔</button>
+          <button class="btn btn-primary btn-sm" onclick="triggerPrintPDF()">🖨️ 另存 PDF / 列印 A4</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 彈窗 2：打包寄給自己 / 貼到 LINE -->
+  <div id="modal-share" class="modal-backdrop no-print hidden" onclick="backdropClose(event, 'modal-share')">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>✉️ 打包寄給自己 / 貼到 LINE 記事本</h3>
+        <button class="btn btn-sm" onclick="closeModal('modal-share')">✕</button>
+      </div>
+      <div class="modal-body" style="display:flex; flex-direction:column; gap:0.85rem;">
+        <div>
+          <label for="share-email" style="display:block; font-size:0.8rem; font-weight:800; margin-bottom:0.3rem;">你的 Email 信箱（選填）：</label>
+          <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+            <input id="share-email" type="email" class="form-input" style="flex:1; min-width:200px;" placeholder="例如：student@gmail.com" />
+            <button class="btn btn-primary" onclick="sendMailto()">📧 開啟信箱寄送</button>
+          </div>
+          <p style="margin:0.35rem 0 0; font-size:0.76rem; color:var(--text-muted);">
+            💡 若電腦未設定預設信箱，請直接按下「一鍵複製」貼到 Gmail 或 LINE 記事本。
+          </p>
+        </div>
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.3rem;">
+            <label for="share-textarea" style="font-size:0.8rem; font-weight:800;">盲區摘要（可直接微調編輯）：</label>
+            <span id="share-count" style="font-size:0.75rem; color:var(--text-muted);"></span>
+          </div>
+          <textarea id="share-textarea" rows="10" class="form-textarea"></textarea>
+        </div>
+      </div>
+      <div class="modal-foot" style="justify-content:flex-end;">
+        <button id="btn-native-share" class="btn btn-known btn-sm hidden" onclick="triggerNativeShare()">📲 手機原生分享</button>
+        <button id="btn-copy-share" class="btn btn-primary" onclick="copyShareText()">📋 一鍵複製（貼到 LINE 記事本）</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 彈窗 3：跨裝置進度備份 -->
+  <div id="modal-backup" class="modal-backdrop no-print hidden" onclick="backdropClose(event, 'modal-backup')">
+    <div class="modal-box narrow">
+      <div class="modal-head">
+        <h3>💾 跨裝置進度備份 (.json)</h3>
+        <button class="btn btn-sm" onclick="closeModal('modal-backup')">✕</button>
+      </div>
+      <div class="modal-body" style="display:flex; flex-direction:column; gap:0.85rem;">
+        <p style="margin:0; font-size:0.86rem; color:var(--text-secondary);">
+          你的心智圖盲區標記、會考作答與收藏紀錄都會自動儲存在目前瀏覽器中。若要移轉到手機或家中電腦，請匯出 .json 進度檔後在新裝置匯入。
+        </p>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.65rem;">
+          <button class="btn btn-known" style="padding:0.9rem; flex-direction:column;" onclick="exportJsonBackup()">
+            <span>⬇️ 匯出進度檔</span>
+            <span style="font-size:0.72rem; opacity:0.85;">下載 .json 備份</span>
+          </button>
+          <button class="btn btn-primary" style="padding:0.9rem; flex-direction:column;" onclick="document.getElementById('json-import-input').click()">
+            <span>⬆️ 匯入進度檔</span>
+            <span style="font-size:0.72rem; opacity:0.85;">還原先前紀錄</span>
+          </button>
+          <input id="json-import-input" type="file" accept=".json" class="hidden" onchange="importJsonBackup(event)" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 彈窗 4：重置確認 -->
+  <div id="modal-reset" class="modal-backdrop no-print hidden" onclick="backdropClose(event, 'modal-reset')">
+    <div class="modal-box narrow">
+      <div class="modal-head">
+        <h3 style="color:var(--danger);">⚠️ 確定要重置本章紀錄嗎？</h3>
+        <button class="btn btn-sm" onclick="closeModal('modal-reset')">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="margin:0; font-size:0.88rem; color:var(--text-secondary);">
+          這會將本章所有心智圖考點重新遮蔽，並清除紅燈盲區標記與會考真題作答／收藏紀錄（建議重置前先匯出進度備份檔）。
+        </p>
+      </div>
+      <div class="modal-foot" style="justify-content:flex-end;">
+        <button class="btn btn-sm" onclick="closeModal('modal-reset')">取消</button>
+        <button class="btn btn-danger btn-sm" onclick="confirmResetChapter()">確定重置</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 彈窗 5：全螢幕圖片放大燈箱 -->
+  <div id="modal-lightbox" class="modal-backdrop no-print hidden" onclick="backdropClose(event, 'modal-lightbox')">
+    <div class="lightbox-box">
+      <div style="display:flex; align-items:center; justify-content:space-between; width:100%; gap:0.75rem;">
+        <span id="lightbox-caption" style="color:#FFFFFF; font-size:0.9rem; font-weight:800;"></span>
+        <button id="btn-close-lightbox" class="btn btn-sm" onclick="closeModal('modal-lightbox')">✕ 關閉放大</button>
+      </div>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="試題放大預覽" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "cap_science_gift_state_v1";
+    const PREF_KEY = "cap_science_gift_prefs_v1";
+
+    let manifestData = null;
+    let chapterCache = {};
+    let currentChapterId = null;
+    let currentChapter = null;
+    let currentSemesterFilter = "全部";
+    let currentTab = "mindmap";
+    let blindFilterOn = false;
+    let quizSectionFilter = "all";
+    let exportFullMode = false;
+
+    let appState = { chapters: {}, lastSaved: "" };
+    let prefs = { theme: "light", largeText: false };
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showToast(msg, type) {
+      const container = document.getElementById("toast-container");
+      const el = document.createElement("div");
+      el.className = "toast " + (type || "info");
+      el.textContent = msg;
+      container.appendChild(el);
+      setTimeout(function () {
+        el.style.opacity = "0";
+        setTimeout(function () { el.remove(); }, 260);
+      }, 2400);
+    }
+
+    function openModal(id) {
+      document.getElementById(id).classList.remove("hidden");
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.add("hidden");
+    }
+    function backdropClose(e, id) {
+      if (e.target && e.target.id === id) closeModal(id);
+    }
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        ["modal-lightbox", "modal-rescue", "modal-share", "modal-backup", "modal-reset"].forEach(closeModal);
+      }
+    });
+
+    /* 主題與大字設定 */
+    function loadPrefs() {
+      try {
+        const raw = localStorage.getItem(PREF_KEY);
+        if (raw) prefs = Object.assign({ theme: "light", largeText: false }, JSON.parse(raw));
+      } catch (e) {}
+      applyPrefs();
+    }
+    function savePrefs() {
+      try { localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); } catch (e) {}
+    }
+    function applyPrefs() {
+      document.documentElement.classList.toggle("dark", prefs.theme === "dark");
+      document.documentElement.classList.toggle("large-text", !!prefs.largeText);
+      const tBtn = document.getElementById("btn-theme");
+      if (tBtn) tBtn.textContent = prefs.theme === "dark" ? "☀️ 書房日間" : "🌙 夜間模式";
+      const lBtn = document.getElementById("btn-large-text");
+      if (lBtn) {
+        lBtn.textContent = prefs.largeText ? "🔍 大字：開" : "🔍 大字模式";
+        lBtn.classList.toggle("btn-primary", !!prefs.largeText);
+      }
+    }
+    function toggleTheme() {
+      prefs.theme = prefs.theme === "dark" ? "light" : "dark";
+      savePrefs();
+      applyPrefs();
+      showToast(prefs.theme === "dark" ? "🌙 已切換為夜間護眼模式" : "☀️ 已切換為日間書房筆記風", "info");
+    }
+    function toggleLargeText() {
+      prefs.largeText = !prefs.largeText;
+      savePrefs();
+      applyPrefs();
+      showToast(prefs.largeText ? "🔍 已開啟大字模式（1.15 倍）" : "🔍 已恢復標準字級", "info");
+    }
+
+    /* 學習進度狀態管理 */
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && parsed.chapters) appState = parsed;
+        }
+      } catch (e) {}
+      if (appState.lastSaved) {
+        document.getElementById("autosave-badge").textContent = "💾 已自動儲存 (" + appState.lastSaved + ")";
+      }
+    }
+    function saveState() {
+      const ts = new Date().toTimeString().slice(0, 8);
+      appState.lastSaved = ts;
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appState)); } catch (e) {}
+      const badge = document.getElementById("autosave-badge");
+      if (badge) badge.textContent = "💾 已自動儲存 (" + ts + ")";
+    }
+
+    function ensureChapterState(chData) {
+      const cid = chData.chapterId;
+      if (!appState.chapters[cid]) {
+        appState.chapters[cid] = { nodes: {}, quizzes: {} };
+      }
+      const st = appState.chapters[cid];
+      if (!st.nodes) st.nodes = {};
+      if (!st.quizzes) st.quizzes = {};
+      (chData.mindmap || []).forEach(function (sec) {
+        (sec.nodes || []).forEach(function (n) {
+          if (!st.nodes[n.id]) st.nodes[n.id] = { stage: 0, status: "none" };
+        });
+      });
+      (chData.questions || []).forEach(function (q) {
+        if (!st.quizzes[q.id]) st.quizzes[q.id] = { selected: null, starred: false, xray: false, showStats: false };
+      });
+      return st;
+    }
+
+    async function loadChapterJson(chapterId) {
+      if (chapterCache[chapterId]) return chapterCache[chapterId];
+      const res = await fetch("data/chapters/" + chapterId + ".json");
+      if (!res.ok) throw new Error("無法載入章節資料：" + chapterId);
+      const data = await res.json();
+      chapterCache[chapterId] = data;
+      ensureChapterState(data);
+      return data;
+    }
+
+    /* 全站統計 */
+    function computeGlobalStats() {
+      let known = 0, blind = 0, answered = 0, wrongOrStar = 0;
+      Object.keys(chapterCache).forEach(function (cid) {
+        const ch = chapterCache[cid];
+        const st = ensureChapterState(ch);
+        Object.values(st.nodes).forEach(function (ns) {
+          if (ns.status === "known") known++;
+          if (ns.status === "blind") blind++;
+        });
+        (ch.questions || []).forEach(function (q) {
+          const qs = st.quizzes[q.id];
+          if (qs.selected !== null) {
+            answered++;
+            if (qs.selected !== q.answer) wrongOrStar++;
+            else if (qs.starred) wrongOrStar++;
+          } else if (qs.starred) {
+            wrongOrStar++;
+          }
+        });
+      });
+      return { known: known, blind: blind, answered: answered, wrongOrStar: wrongOrStar };
+    }
+
+    function updateLobbyStats() {
+      const gs = computeGlobalStats();
+      const readyCount = manifestData ? manifestData.chapters.filter(function (c) { return c.status === "ready"; }).length : 0;
+      const totalCount = manifestData ? manifestData.chapters.length : 0;
+      document.getElementById("lobby-stat-known").textContent = gs.known + " 個";
+      document.getElementById("lobby-stat-blind").textContent = gs.blind + " 個";
+      document.getElementById("lobby-stat-quiz").textContent = gs.answered + " 題（錯題／收藏 " + gs.wrongOrStar + "）";
+      document.getElementById("lobby-stat-unlocked").textContent = readyCount + " / " + totalCount + " 單元";
+    }
+
+    /* 第一層：大廳渲染 */
+    function renderLobby() {
+      updateLobbyStats();
+      renderTop5();
+      renderSemesterTabs();
+      renderChapterGrid();
+    }
+
+    function renderTop5() {
+      const container = document.getElementById("top5-container");
+      const mapById = {};
+      manifestData.chapters.forEach(function (c) { mapById[c.id] = c; });
+      const html = manifestData.top5Ids.map(function (id, idx) {
+        const c = mapById[id];
+        if (!c) return "";
+        const isReady = c.status === "ready";
+        return (
+          '<button class="top5-card" data-top5-id="' + escapeHtml(c.id) + '" onclick="handleChapterCardClick(\'' + escapeHtml(c.id) + '\')">' +
+            '<div style="display:flex; justify-content:space-between; align-items:center; width:100%;">' +
+              '<span class="top5-rank">🔥 TOP ' + (idx + 1) + '</span>' +
+              '<span class="pill" style="font-size:0.7rem;">' + escapeHtml(c.semester) + '</span>' +
+            '</div>' +
+            '<div style="font-size:0.95rem; font-weight:900; color:var(--text); line-height:1.35;">' + escapeHtml(c.title) + '</div>' +
+            '<div style="display:flex; justify-content:space-between; align-items:center; width:100%; font-size:0.75rem; font-weight:800;">' +
+              '<span style="color:var(--primary);">歷屆 ' + c.qCount + ' 題</span>' +
+              '<span style="color:' + (isReady ? "var(--known)" : "var(--text-muted)") + ';">' + (isReady ? "✅ 立即複習 →" : "🔒 陸續解鎖中") + '</span>' +
+            '</div>' +
+          '</button>'
+        );
+      }).join("");
+      container.innerHTML = html;
+    }
+
+    function renderSemesterTabs() {
+      const sems = ["全部", "2上", "2下", "3上", "3下"];
+      document.getElementById("semester-tabs").innerHTML = sems.map(function (s) {
+        const active = currentSemesterFilter === s ? " active" : "";
+        return '<button class="sem-tab' + active + '" onclick="setSemesterFilter(\'' + s + '\')">' + s + '</button>';
+      }).join("");
+    }
+
+    function setSemesterFilter(sem) {
+      currentSemesterFilter = sem;
+      renderSemesterTabs();
+      renderChapterGrid();
+    }
+
+    function renderChapterGrid() {
+      const container = document.getElementById("chapter-grid");
+      const list = manifestData.chapters.filter(function (c) {
+        return currentSemesterFilter === "全部" || c.semester === currentSemesterFilter;
+      });
+      container.innerHTML = list.map(function (c) {
+        const isReady = c.status === "ready";
+        let progHtml = "";
+        if (isReady && chapterCache[c.id]) {
+          const ch = chapterCache[c.id];
+          const st = ensureChapterState(ch);
+          const totalN = Object.keys(st.nodes).length;
+          const knownN = Object.values(st.nodes).filter(function (x) { return x.status === "known"; }).length;
+          const pct = totalN ? Math.round((knownN / totalN) * 100) : 0;
+          progHtml =
+            '<div style="display:flex; flex-direction:column; gap:0.25rem; width:100%;">' +
+              '<div style="display:flex; justify-content:space-between; font-size:0.72rem; color:var(--text-muted); font-weight:700;">' +
+                '<span>掌握度 ' + knownN + '/' + totalN + '</span><span>' + pct + '%</span>' +
+              '</div>' +
+              '<div class="progress-track"><div class="progress-fill" style="width:' + pct + '%;"></div></div>' +
+            '</div>';
+        }
+        return (
+          '<button class="chapter-card ' + (isReady ? "ready" : "locked") + '" data-chapter-id="' + escapeHtml(c.id) + '" onclick="handleChapterCardClick(\'' + escapeHtml(c.id) + '\')">' +
+            '<div class="chapter-meta">' +
+              '<span class="pill pill-primary">' + escapeHtml(c.semester) + '</span>' +
+              '<span style="color:' + (isReady ? "var(--known)" : "var(--text-muted)") + ';">' + (isReady ? "✅ 已開放・進入複習 →" : "🔒 陸續解鎖中") + '</span>' +
+            '</div>' +
+            '<div class="chapter-name">' + escapeHtml(c.title) + '</div>' +
+            '<div style="font-size:0.76rem; color:var(--text-secondary); font-weight:700;">⚡ 111～115 會考精選：' + c.qCount + ' 題</div>' +
+            progHtml +
+          '</button>'
+        );
+      }).join("");
+    }
+
+    async function handleChapterCardClick(chapterId) {
+      const meta = manifestData.chapters.find(function (c) { return c.id === chapterId; });
+      if (!meta || meta.status !== "ready") {
+        showToast("🔒「" + (meta ? meta.title : chapterId) + "」陸續解鎖中，請先體驗已開放單元！", "info");
+        return;
+      }
+      await openChapter(chapterId);
+    }
+
+    function goLobby() {
+      currentChapterId = null;
+      currentChapter = null;
+      document.getElementById("view-chapter").classList.add("hidden");
+      document.getElementById("view-lobby").classList.remove("hidden");
+      renderLobby();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    /* 第二層：單章複習室 */
+    async function openChapter(chapterId) {
+      try {
+        const data = await loadChapterJson(chapterId);
+        currentChapterId = chapterId;
+        currentChapter = data;
+        blindFilterOn = false;
+        quizSectionFilter = "all";
+        currentTab = "mindmap";
+
+        document.getElementById("view-lobby").classList.add("hidden");
+        document.getElementById("view-chapter").classList.remove("hidden");
+
+        populateChapterSwitcher();
+        syncBlindFilterButton();
+        switchChapterTab("mindmap");
+        renderChapterAll();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } catch (err) {
+        console.error(err);
+        showToast("❌ 載入章節失敗：" + err.message, "error");
+      }
+    }
+
+    function populateChapterSwitcher() {
+      const sel = document.getElementById("chapter-switcher");
+      sel.innerHTML = manifestData.chapters.map(function (c) {
+        const label = c.semester + " " + c.title + (c.status === "ready" ? "" : "（陸續解鎖中）");
+        return '<option value="' + escapeHtml(c.id) + '"' + (c.id === currentChapterId ? " selected" : "") + (c.status !== "ready" ? " disabled" : "") + '>' + escapeHtml(label) + '</option>';
+      }).join("");
+    }
+
+    function onChapterSwitch(chapterId) {
+      if (chapterId && chapterId !== currentChapterId) openChapter(chapterId);
+    }
+
+    function switchChapterTab(tab) {
+      currentTab = tab;
+      document.getElementById("panel-mindmap").classList.toggle("hidden", tab !== "mindmap");
+      document.getElementById("panel-quiz").classList.toggle("hidden", tab !== "quiz");
+      document.getElementById("tab-mindmap-btn").classList.toggle("active", tab === "mindmap");
+      document.getElementById("tab-quiz-btn").classList.toggle("active", tab === "quiz");
+    }
+
+    function syncBlindFilterButton() {
+      const btn = document.getElementById("btn-blind-filter");
+      btn.classList.toggle("active", blindFilterOn);
+      btn.textContent = blindFilterOn ? "🔴 紅燈盲區篩選：開" : "🔴 只看紅燈盲區";
+    }
+
+    function toggleBlindFilter() {
+      blindFilterOn = !blindFilterOn;
+      syncBlindFilterButton();
+      quizSectionFilter = blindFilterOn ? "wrong_star" : "all";
+      renderMindmap();
+      renderQuizFilters();
+      renderQuizList();
+    }
+
+    function revealAllCurrentNodes() {
+      if (!currentChapter) return;
+      const st = ensureChapterState(currentChapter);
+      Object.keys(st.nodes).forEach(function (nid) { st.nodes[nid].stage = 2; });
+      saveState();
+      renderMindmap();
+      switchChapterTab("mindmap");
+      showToast("👁️ 已展開本章全部考點", "info");
+    }
+
+    function openResetModal() { openModal("modal-reset"); }
+    function confirmResetChapter() {
+      if (!currentChapter) return;
+      appState.chapters[currentChapter.chapterId] = { nodes: {}, quizzes: {} };
+      ensureChapterState(currentChapter);
+      blindFilterOn = false;
+      quizSectionFilter = "all";
+      saveState();
+      syncBlindFilterButton();
+      closeModal("modal-reset");
+      renderChapterAll();
+      showToast("🔄 已重置本章所有盲測與作答紀錄", "info");
+    }
+
+    function updateChapterStats() {
+      if (!currentChapter) return;
+      const st = ensureChapterState(currentChapter);
+      const totalNodes = Object.keys(st.nodes).length;
+      let known = 0, blind = 0;
+      Object.values(st.nodes).forEach(function (ns) {
+        if (ns.status === "known") known++;
+        if (ns.status === "blind") blind++;
+      });
+      const qs = currentChapter.questions || [];
+      let answered = 0;
+      qs.forEach(function (q) {
+        if (st.quizzes[q.id].selected !== null) answered++;
+      });
+      document.getElementById("ch-stat-known").textContent = "✅ " + known + " / " + totalNodes + " 已掌握";
+      document.getElementById("ch-stat-blind").textContent = "🔴 " + blind + " 盲區";
+      document.getElementById("ch-stat-quiz").textContent = "⚡ " + answered + " / " + qs.length + " 已作答";
+      document.getElementById("tab-mindmap-btn").textContent = "🧠 盲測心智圖（" + totalNodes + " 考點）";
+      document.getElementById("tab-quiz-btn").textContent = "⚡ 111～115 會考真題（全 " + qs.length + " 題）";
+    }
+
+    function renderChapterAll() {
+      updateChapterStats();
+      renderChapterBanner();
+      renderMindmap();
+      renderQuizFilters();
+      renderQuizList();
+    }
+
+    function renderChapterBanner() {
+      const ch = currentChapter;
+      const stats = ch.stats || {};
+      document.getElementById("chapter-banner").innerHTML =
+        '<span class="pill pill-blind">🔥 近五年會考共 ' + (stats.totalQuestions || ch.questions.length) + ' 題・平均通過率 ' + (stats.avgPassRate || "-") + '%</span>' +
+        '<h2>' + escapeHtml(ch.semester + " " + ch.title) + '</h2>' +
+        '<p style="margin:0; font-size:0.84rem; color:var(--text-secondary);">' +
+          '三階段主動回憶：<strong>點選 1 下看提示</strong> → <strong>點選 2 下核對重點與課本頁碼</strong> → <strong>自評打勾自動儲存</strong>' +
+        '</p>';
+    }
+
+    function advanceNode(nodeId) {
+      const st = ensureChapterState(currentChapter);
+      if (st.nodes[nodeId].stage < 2) {
+        st.nodes[nodeId].stage++;
+        saveState();
+        renderMindmap();
+      }
+    }
+
+    function setNodeStatus(e, nodeId, status) {
+      e.stopPropagation();
+      const st = ensureChapterState(currentChapter);
+      st.nodes[nodeId].status = st.nodes[nodeId].status === status ? "none" : status;
+      saveState();
+      updateChapterStats();
+      renderMindmap();
+    }
+
+    function jumpToQuizSection(sectionId) {
+      blindFilterOn = false;
+      syncBlindFilterButton();
+      quizSectionFilter = sectionId;
+      renderQuizFilters();
+      renderQuizList();
+      switchChapterTab("quiz");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function jumpToMindmapSection(sectionId) {
+      blindFilterOn = false;
+      syncBlindFilterButton();
+      renderMindmap();
+      switchChapterTab("mindmap");
+      setTimeout(function () {
+        const el = document.getElementById("sec-" + sectionId);
+        if (el) {
+          el.scrollIntoView({ behavior: "smooth", block: "center" });
+          el.classList.add("highlight-pulse");
+          setTimeout(function () { el.classList.remove("highlight-pulse"); }, 1700);
+        }
+      }, 100);
+    }
+
+    function renderMindmap() {
+      const container = document.getElementById("mindmap-grid");
+      const st = ensureChapterState(currentChapter);
+      let visibleNodes = 0;
+
+      const html = (currentChapter.mindmap || []).map(function (sec) {
+        const secQCount = (currentChapter.questions || []).filter(function (q) { return q.sectionId === sec.sectionId; }).length;
+        const nodes = (sec.nodes || []).filter(function (n) {
+          return !blindFilterOn || st.nodes[n.id].status === "blind";
+        });
+        if (blindFilterOn && nodes.length === 0) return "";
+        visibleNodes += nodes.length;
+
+        const nodesHtml = nodes.map(function (n, idx) {
+          const ns = st.nodes[n.id];
+          if (ns.stage === 0) {
+            return (
+              '<div class="node-stage0" data-node-id="' + escapeHtml(n.id) + '" onclick="advanceNode(\'' + escapeHtml(n.id) + '\')">' +
+                '<div style="display:flex; align-items:center; gap:0.65rem;">' +
+                  '<span style="font-size:1.1rem;">🔒</span>' +
+                  '<div>' +
+                    '<div style="font-size:0.9rem; font-weight:900; color:var(--text);">考點 ' + (idx + 1) + '｜先在腦中回想，點選第 1 下看提示</div>' +
+                    '<div style="font-size:0.75rem; color:var(--text-muted);">主動回憶是考前記憶鞏固最有效的方法</div>' +
+                  '</div>' +
+                '</div>' +
+                '<span class="pill pill-primary">點 1 下 →</span>' +
+              '</div>'
+            );
+          }
+          if (ns.stage === 1) {
+            return (
+              '<div class="node-stage1" data-node-id="' + escapeHtml(n.id) + '" onclick="advanceNode(\'' + escapeHtml(n.id) + '\')">' +
+                '<div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.3rem;">' +
+                  '<span class="pill pill-amber">💡 思考提示</span>' +
+                  '<span style="font-size:0.75rem; font-weight:800; color:var(--amber);">點選第 2 下核對完整重點 →</span>' +
+                '</div>' +
+                '<div style="font-size:0.96rem; font-weight:900; color:var(--text);">' + escapeHtml(n.hint) + '</div>' +
+              '</div>'
+            );
+          }
+
+          const statusCls = ns.status === "known" ? " status-known" : ns.status === "blind" ? " status-blind" : "";
+          const badgeHtml = ns.status === "known"
+            ? '<span class="pill pill-known">✅ 已掌握</span>'
+            : ns.status === "blind"
+            ? '<span class="pill pill-blind">🔴 紅燈盲區</span>'
+            : "";
+
+          return (
+            '<div class="node-stage2' + statusCls + '" data-node-id="' + escapeHtml(n.id) + '">' +
+              '<div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.4rem;">' +
+                '<div style="font-size:0.95rem; font-weight:900; color:var(--primary);">' + escapeHtml(n.hint) + '</div>' +
+                '<div style="display:flex; flex-wrap:wrap; gap:0.35rem;">' +
+                  '<span class="pill">📖 ' + escapeHtml(n.textbookRef) + '</span>' +
+                  badgeHtml +
+                '</div>' +
+              '</div>' +
+              '<p style="margin:0; font-size:0.88rem; color:var(--text); line-height:1.65;">' + escapeHtml(n.content) + '</p>' +
+              '<div class="trap-box">⚠️ 易錯陷阱：' + escapeHtml(n.trap) + '</div>' +
+              '<div class="self-eval-row">' +
+                '<button class="btn btn-known btn-sm' + (ns.status === "known" ? " active" : "") + '" data-eval="known" onclick="setNodeStatus(event, \'' + escapeHtml(n.id) + '\', \'known\')">✅ 我有想到（已掌握）</button>' +
+                '<button class="btn btn-blind btn-sm' + (ns.status === "blind" ? " active" : "") + '" data-eval="blind" onclick="setNodeStatus(event, \'' + escapeHtml(n.id) + '\', \'blind\')">🔴 忘記了（加入盲區）</button>' +
+              '</div>' +
+            '</div>'
+          );
+        }).join("");
+
+        const jumpHtml = secQCount > 0
+          ? '<button class="btn btn-amber btn-sm" onclick="jumpToQuizSection(\'' + escapeHtml(sec.sectionId) + '\')">⚡ 練這節會考題 (' + secQCount + ')</button>'
+          : '<span class="pill">基礎打底</span>';
+
+        return (
+          '<article id="sec-' + escapeHtml(sec.sectionId) + '" class="card section-card">' +
+            '<div class="section-card-head">' +
+              '<h3 class="section-card-title">' + escapeHtml(sec.sectionTitle) + '</h3>' +
+              jumpHtml +
+            '</div>' +
+            '<div class="section-card-body">' + nodesHtml + '</div>' +
+          '</article>'
+        );
+      }).join("");
+
+      if (blindFilterOn && visibleNodes === 0) {
+        container.innerHTML =
+          '<div class="card" style="grid-column:1/-1; padding:2.2rem 1.2rem; text-align:center;">' +
+            '<div style="font-size:2rem;">🎉</div>' +
+            '<div style="font-size:1.05rem; font-weight:900; margin:0.4rem 0;">本章目前沒有紅燈盲區！</div>' +
+            '<p style="font-size:0.84rem; color:var(--text-muted); margin:0 0 0.9rem;">展開考點後若按下「🔴 忘記了（加入盲區）」，系統會自動集中到這裡。</p>' +
+            '<button class="btn btn-primary" onclick="toggleBlindFilter()">顯示全部考點</button>' +
+          '</div>';
+      } else {
+        container.innerHTML = html;
+      }
+    }
+
+    /* 會考真題區 */
+    function renderQuizFilters() {
+      const container = document.getElementById("quiz-section-filters");
+      const qs = currentChapter.questions || [];
+      const tabs = [{ id: "all", label: "全部 (" + qs.length + ")" }];
+      (currentChapter.mindmap || []).forEach(function (sec) {
+        const cnt = qs.filter(function (q) { return q.sectionId === sec.sectionId; }).length;
+        if (cnt > 0) tabs.push({ id: sec.sectionId, label: sec.sectionTitle + " (" + cnt + ")" });
+      });
+      tabs.push({ id: "wrong_star", label: "⭐ 只看錯題與收藏" });
+
+      container.innerHTML = tabs.map(function (t) {
+        const active = quizSectionFilter === t.id ? " btn-primary" : "";
+        return '<button class="btn btn-sm' + active + '" onclick="setQuizFilter(\'' + escapeHtml(t.id) + '\')">' + escapeHtml(t.label) + '</button>';
+      }).join("");
+    }
+
+    function setQuizFilter(id) {
+      quizSectionFilter = id;
+      renderQuizFilters();
+      renderQuizList();
+    }
+
+    function selectAnswer(qId, optKey) {
+      const st = ensureChapterState(currentChapter);
+      st.quizzes[qId].selected = optKey;
+      saveState();
+      updateChapterStats();
+      renderQuizList();
+    }
+
+    function toggleStarQuiz(qId) {
+      const st = ensureChapterState(currentChapter);
+      st.quizzes[qId].starred = !st.quizzes[qId].starred;
+      saveState();
+      updateChapterStats();
+      renderQuizList();
+      showToast(st.quizzes[qId].starred ? "⭐ 已加入個人急救單" : "已從急救單移出", "info");
+    }
+
+    function toggleQuizXray(qId) {
+      const st = ensureChapterState(currentChapter);
+      st.quizzes[qId].xray = !st.quizzes[qId].xray;
+      saveState();
+      renderQuizList();
+    }
+
+    function toggleQuizStats(qId) {
+      const st = ensureChapterState(currentChapter);
+      st.quizzes[qId].showStats = !st.quizzes[qId].showStats;
+      saveState();
+      renderQuizList();
+    }
+
+    function openLightbox(src, caption) {
+      document.getElementById("lightbox-img").src = src;
+      document.getElementById("lightbox-caption").textContent = caption || "圖片放大預覽";
+      openModal("modal-lightbox");
+    }
+
+    function renderQuizList() {
+      const container = document.getElementById("quiz-list");
+      const st = ensureChapterState(currentChapter);
+      const allQs = currentChapter.questions || [];
+      const secTitleMap = {};
+      (currentChapter.mindmap || []).forEach(function (s) { secTitleMap[s.sectionId] = s.sectionTitle; });
+
+      const filtered = allQs.filter(function (q) {
+        if (quizSectionFilter === "all") return true;
+        if (quizSectionFilter === "wrong_star") {
+          const qs = st.quizzes[q.id];
+          return (qs.selected !== null && qs.selected !== q.answer) || qs.starred;
+        }
+        return q.sectionId === quizSectionFilter;
+      });
+
+      document.getElementById("quiz-count-label").textContent = "顯示 " + filtered.length + " / " + allQs.length + " 題";
+
+      if (filtered.length === 0) {
+        container.innerHTML =
+          '<div class="card" style="padding:2rem; text-align:center;">' +
+            '<div style="font-size:1.8rem;">✨</div>' +
+            '<div style="font-size:1rem; font-weight:900; margin:0.4rem 0;">目前沒有符合條件的題目！</div>' +
+            '<button class="btn btn-primary" onclick="setQuizFilter(\'all\')">檢視全部題目</button>' +
+          '</div>';
+        return;
+      }
+
+      container.innerHTML = filtered.map(function (q) {
+        const qs = st.quizzes[q.id];
+        const secLabel = secTitleMap[q.sectionId] || q.sectionId;
+        const diffPill = q.difficulty === "難" ? "pill-blind" : q.difficulty === "易" ? "pill-known" : "pill-amber";
+
+        const optsHtml = ["A", "B", "C", "D"].map(function (k) {
+          let cls = "opt-btn";
+          let icon = "";
+          if (qs.selected !== null) {
+            if (k === q.answer) { cls += " correct"; icon = " ✅"; }
+            else if (qs.selected === k) { cls += " wrong"; icon = " ❌"; }
+          }
+          return '<button class="' + cls + '" data-qid="' + escapeHtml(q.id) + '" data-opt="' + k + '" onclick="selectAnswer(\'' + escapeHtml(q.id) + '\', \'' + k + '\')">選項 (' + k + ')' + icon + '</button>';
+        }).join("");
+
+        const xrayHtml = qs.xray ? (
+          '<div class="xray-panel">' +
+            '<div style="font-size:0.82rem; font-weight:900; color:var(--amber);">🔎 關鍵字透視鏡（先抓這幾個字秒殺）</div>' +
+            '<div class="kw-list">' +
+              (q.keywords || []).map(function (kw) { return '<span class="kw-tag">' + escapeHtml(kw) + '</span>'; }).join("") +
+            '</div>' +
+            '<div style="font-size:0.9rem; font-weight:800; color:var(--text);">🔑 一句話破題：' + escapeHtml(q.oneLineBreak) + '</div>' +
+          '</div>'
+        ) : "";
+
+        // 找出非正解中的最高誘答選項
+        let maxTrapKey = null;
+        let maxTrapVal = -1;
+        ["A", "B", "C", "D"].forEach(function (k) {
+          if (k !== q.answer && q.optionRates && q.optionRates[k] > maxTrapVal) {
+            maxTrapVal = q.optionRates[k];
+            maxTrapKey = k;
+          }
+        });
+
+        const statsHtml = qs.showStats ? (
+          '<div class="stats-panel">' +
+            '<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem;">' +
+              '<span style="font-size:0.88rem; font-weight:900; color:var(--primary);">📊 全國考生選答率分布（正解：' + escapeHtml(q.answer) + '）</span>' +
+              '<span class="pill">全體通過率 ' + q.passRate + '%</span>' +
+            '</div>' +
+            ["A", "B", "C", "D"].map(function (k) {
+              const rate = (q.optionRates && typeof q.optionRates[k] === "number") ? q.optionRates[k] : 0;
+              const isAns = k === q.answer;
+              const isTrap = k === maxTrapKey && rate >= 15;
+              const fillCls = isAns ? "is-ans" : isTrap ? "is-trap" : "";
+              const labelColor = isAns ? "var(--known)" : isTrap ? "var(--danger)" : "var(--text-secondary)";
+              const tag = isAns ? " ✅ 正答" : isTrap ? " 💣 最大誘答陷阱" : "";
+              return (
+                '<div class="bar-row">' +
+                  '<div class="bar-head" style="color:' + labelColor + ';">' +
+                    '<span>選項 (' + k + ')' + tag + '</span><span>' + rate.toFixed(1) + '%</span>' +
+                  '</div>' +
+                  '<div class="bar-track"><div class="bar-fill ' + fillCls + '" style="width:' + Math.min(100, rate) + '%;"></div></div>' +
+                '</div>'
+              );
+            }).join("") +
+            '<div class="trap-box">🚨 陷阱拆解：' + escapeHtml(q.trapAnalysis) + '</div>' +
+            '<div class="textbook-ref-line">📖 對應課本：' + escapeHtml(q.textbookRef) + '</div>' +
+          '</div>'
+        ) : "";
+
+        return (
+          '<article class="card quiz-card" data-quiz-card="' + escapeHtml(q.id) + '">' +
+            '<div class="quiz-head">' +
+              '<div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.45rem;">' +
+                '<span class="quiz-id-title">' + q.year + ' 年會考 第 ' + q.qNum + ' 題</span>' +
+                '<button class="pill pill-primary" style="cursor:pointer;" onclick="jumpToMindmapSection(\'' + escapeHtml(q.sectionId) + '\')">🌿 ' + escapeHtml(secLabel) + ' ↩</button>' +
+                '<span class="pill ' + diffPill + '">' + escapeHtml(q.difficulty) + '｜通過率 ' + q.passRate + '%</span>' +
+              '</div>' +
+              '<div class="btn-group">' +
+                '<button class="btn btn-amber btn-sm' + (qs.starred ? " active" : "") + '" onclick="toggleStarQuiz(\'' + escapeHtml(q.id) + '\')">' + (qs.starred ? "⭐ 已收錄急救單" : "☆ 加入急救單") + '</button>' +
+                '<button class="btn btn-amber btn-sm' + (qs.xray ? " active" : "") + '" data-xray-btn="' + escapeHtml(q.id) + '" onclick="toggleQuizXray(\'' + escapeHtml(q.id) + '\')">🔎 ' + (qs.xray ? "收合透視鏡" : "關鍵字透視鏡") + '</button>' +
+                '<button class="btn btn-primary btn-sm" data-stats-btn="' + escapeHtml(q.id) + '" onclick="toggleQuizStats(\'' + escapeHtml(q.id) + '\')">📊 ' + (qs.showStats ? "收合解析" : "揭曉正解與分布") + '</button>' +
+              '</div>' +
+            '</div>' +
+
+            '<div class="exam-img-frame" onclick="openLightbox(\'' + escapeHtml(q.examImg) + '\', \'' + q.year + ' 年會考 第 ' + q.qNum + ' 題\')">' +
+              '<img src="' + escapeHtml(q.examImg) + '" alt="' + q.year + ' 年會考第 ' + q.qNum + ' 題原題圖" loading="lazy" />' +
+              '<div class="exam-img-caption">🔍 點選試題原圖可全螢幕放大檢視（300 DPI 無損原題）</div>' +
+            '</div>' +
+
+            '<div class="options-grid">' + optsHtml + '</div>' +
+            xrayHtml +
+            statsHtml +
+          '</article>'
+        );
+      }).join("");
+    }
+
+    /* 匯出急救單、純文字、LINE / Email、JSON 備份 */
+    function collectExportItems(useFull) {
+      const targetChapters = currentChapter ? [currentChapter] : Object.values(chapterCache);
+      const nodes = [];
+      const quizzes = [];
+      targetChapters.forEach(function (ch) {
+        const st = ensureChapterState(ch);
+        (ch.mindmap || []).forEach(function (sec) {
+          (sec.nodes || []).forEach(function (n) {
+            if (useFull || st.nodes[n.id].status === "blind") {
+              nodes.push({ chapter: ch.semester + " " + ch.title, section: sec.sectionTitle, node: n });
+            }
+          });
+        });
+        (ch.questions || []).forEach(function (q) {
+          const qs = st.quizzes[q.id];
+          const isWrong = qs.selected !== null && qs.selected !== q.answer;
+          if (useFull || isWrong || qs.starred) {
+            quizzes.push({ chapter: ch.semester + " " + ch.title, q: q });
+          }
+        });
+      });
+      return { nodes: nodes, quizzes: quizzes };
+    }
+
+    function buildPlainTextSummary(useFull) {
+      const items = collectExportItems(useFull);
+      const dateStr = new Date().toLocaleDateString("zh-TW");
+      const scopeName = currentChapter ? (currentChapter.semester + " " + currentChapter.title) : "全站已開放單元";
+      const lines = [
+        (useFull ? "【國中自然會考全章精華】" : "【國中自然會考盲區急救單】") + scopeName,
+        "產生日期：" + dateStr,
+        "========================================",
+        "",
+        "【一、心智圖" + (useFull ? "核心考點" : "紅燈盲區考點") + "（共 " + items.nodes.length + " 個）】"
+      ];
+      if (items.nodes.length === 0) {
+        lines.push("（目前尚無標記紅燈盲區）");
+      } else {
+        items.nodes.forEach(function (it, i) {
+          lines.push((i + 1) + ". [" + it.section + "] " + it.node.hint + "（" + it.node.textbookRef + "）");
+          lines.push("   • 重點：" + it.node.content);
+          lines.push("   • ⚠️ 陷阱：" + it.node.trap);
+          lines.push("");
+        });
+      }
+      lines.push("【二、111～115 會考真題" + (useFull ? "關鍵字破題" : "錯題與收藏題") + "（共 " + items.quizzes.length + " 題）】");
+      if (items.quizzes.length === 0) {
+        lines.push("（目前尚無錯題或收藏題）");
+      } else {
+        items.quizzes.forEach(function (it, i) {
+          const q = it.q;
+          lines.push((i + 1) + ". " + q.year + "年 Q" + q.qNum + "（正解：" + q.answer + "｜通過率 " + q.passRate + "%）");
+          lines.push("   • 關鍵字：" + (q.keywords || []).join("、"));
+          lines.push("   • 🔑 破題：" + q.oneLineBreak);
+          lines.push("   • 🚨 陷阱：" + q.trapAnalysis);
+          lines.push("   • 📖 課本：" + q.textbookRef);
+          lines.push("");
+        });
+      }
+      lines.push("========================================");
+      lines.push("💡 考前提醒：熟讀課本實驗與圖表，看到長題幹先圈關鍵字！");
+      return lines.join("\n");
+    }
+
+    function openRescueModal(forceFull) {
+      exportFullMode = !!forceFull;
+      renderRescueModal();
+      openModal("modal-rescue");
+    }
+    function toggleExportScope() {
+      exportFullMode = !exportFullMode;
+      renderRescueModal();
+    }
+
+    function renderRescueModal() {
+      const personal = collectExportItems(false);
+      const isEmptyPersonal = personal.nodes.length === 0 && personal.quizzes.length === 0;
+      const items = exportFullMode ? collectExportItems(true) : personal;
+      const scopeName = currentChapter ? (currentChapter.semester + " " + currentChapter.title) : "全站已開放單元";
+
+      document.getElementById("rescue-title").textContent = exportFullMode
+        ? "📚 全章完整精華預覽（" + scopeName + "）"
+        : "📄 個人考前盲區急救單預覽";
+      document.getElementById("btn-toggle-export-scope").textContent = exportFullMode
+        ? "🔴 切換回「個人紅燈盲區」"
+        : "📚 改為匯出「全章完整精華」";
+
+      const body = document.getElementById("rescue-body");
+      if (!exportFullMode && isEmptyPersonal) {
+        body.innerHTML =
+          '<div style="text-align:center; padding:1.8rem 1rem;">' +
+            '<div style="font-size:2rem;">📝</div>' +
+            '<div style="font-size:1rem; font-weight:900; margin:0.4rem 0;">目前尚未標記任何紅燈盲區或錯題／收藏題！</div>' +
+            '<p style="font-size:0.84rem; color:var(--text-muted); margin-bottom:1rem;">可先回心智圖標記忘記的考點，或直接切換匯出「全章完整精華」。</p>' +
+            '<button class="btn btn-primary" onclick="openRescueModal(true)">📚 立即預覽全章完整精華</button>' +
+          '</div>';
+      } else {
+        body.innerHTML =
+          '<h4 style="margin:0 0 0.5rem; font-size:0.9rem; color:var(--blind);">🧠 心智圖重點（' + items.nodes.length + ' 個）</h4>' +
+          (items.nodes.length === 0 ? '<p style="font-size:0.82rem; color:var(--text-muted);">無</p>' : items.nodes.map(function (it) {
+            return (
+              '<div class="card" style="padding:0.75rem 0.9rem; margin-bottom:0.55rem;">' +
+                '<div style="font-weight:900; font-size:0.88rem; color:var(--primary);">[' + escapeHtml(it.section) + '] ' + escapeHtml(it.node.hint) + '</div>' +
+                '<div style="font-size:0.84rem; margin-top:0.25rem;">' + escapeHtml(it.node.content) + '</div>' +
+                '<div style="font-size:0.78rem; color:var(--danger); margin-top:0.25rem;">⚠️ ' + escapeHtml(it.node.trap) + '</div>' +
+              '</div>'
+            );
+          }).join("")) +
+          '<h4 style="margin:1rem 0 0.5rem; font-size:0.9rem; color:var(--primary);">⚡ 會考真題破題（' + items.quizzes.length + ' 題）</h4>' +
+          (items.quizzes.length === 0 ? '<p style="font-size:0.82rem; color:var(--text-muted);">無</p>' : items.quizzes.map(function (it) {
+            const q = it.q;
+            return (
+              '<div class="card" style="padding:0.75rem 0.9rem; margin-bottom:0.55rem;">' +
+                '<div style="font-weight:900; font-size:0.88rem; color:var(--primary);">' + q.year + '年 Q' + q.qNum + '（正解：' + escapeHtml(q.answer) + '｜通過率 ' + q.passRate + '%）</div>' +
+                '<div style="font-size:0.84rem; margin-top:0.25rem;">🔑 ' + escapeHtml(q.oneLineBreak) + '</div>' +
+                '<div style="font-size:0.78rem; color:var(--danger); margin-top:0.25rem;">🚨 ' + escapeHtml(q.trapAnalysis) + '</div>' +
+              '</div>'
+            );
+          }).join(""));
+      }
+
+      // 準備白底 A4 列印內容
+      const dateStr = new Date().toLocaleDateString("zh-TW");
+      document.getElementById("print-sheet").innerHTML =
+        '<div style="border-bottom:2px solid #1E3A5F; padding-bottom:8px; margin-bottom:14px;">' +
+          '<h1 style="font-size:17pt; font-weight:900; margin:0; color:#1E3A5F;">' +
+            (exportFullMode ? "國中自然會考全章精華：" : "國中自然會考個人盲區急救單：") + escapeHtml(scopeName) +
+          '</h1>' +
+          '<p style="font-size:10pt; color:#475569; margin:4px 0 0;">產生日期：' + dateStr + ' ｜ 心智圖：' + items.nodes.length + ' 個 ｜ 會考真題：' + items.quizzes.length + ' 題</p>' +
+        '</div>' +
+        '<h2 style="font-size:13pt; font-weight:900; margin:12px 0 8px;">一、心智圖重點</h2>' +
+        (items.nodes.length === 0 ? '<p style="font-size:10pt; color:#64748B;">（無）</p>' : items.nodes.map(function (it, i) {
+          return (
+            '<div class="print-card">' +
+              '<div style="font-weight:800; font-size:11pt;">' + (i + 1) + '. [' + escapeHtml(it.section) + '] ' + escapeHtml(it.node.hint) + ' <span style="font-weight:400; color:#475569;">(' + escapeHtml(it.node.textbookRef) + ')</span></div>' +
+              '<div style="margin-top:4px; font-size:10.5pt;">' + escapeHtml(it.node.content) + '</div>' +
+              '<div class="print-alert" style="font-size:10pt;"><strong>⚠️ 易錯陷阱：</strong>' + escapeHtml(it.node.trap) + '</div>' +
+            '</div>'
+          );
+        }).join("")) +
+        '<h2 style="font-size:13pt; font-weight:900; margin:16px 0 8px;">二、111～115 會考真題關鍵字破題</h2>' +
+        (items.quizzes.length === 0 ? '<p style="font-size:10pt; color:#64748B;">（無）</p>' : items.quizzes.map(function (it, i) {
+          const q = it.q;
+          return (
+            '<div class="print-card">' +
+              '<div style="font-weight:800; font-size:11pt;">' + (i + 1) + '. ' + q.year + '年 Q' + q.qNum + '（正解：' + escapeHtml(q.answer) + '｜通過率 ' + q.passRate + '%｜' + escapeHtml(q.textbookRef) + '）</div>' +
+              '<div class="print-kw" style="font-size:10pt;"><strong>🔑 關鍵字破題：</strong>' + escapeHtml(q.oneLineBreak) + '</div>' +
+              '<div class="print-alert" style="font-size:10pt;"><strong>🚨 陷阱拆解：</strong>' + escapeHtml(q.trapAnalysis) + '</div>' +
+            '</div>'
+          );
+        }).join(""));
+    }
+
+    function triggerPrintPDF() {
+      renderRescueModal();
+      window.print();
+    }
+
+    function downloadRescueTxt() {
+      const txt = buildPlainTextSummary(exportFullMode);
+      const blob = new Blob([txt], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = exportFullMode ? "會考自然_全章精華.txt" : "會考自然_個人盲區急救單.txt";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("⬇️ 已下載 .txt 純文字急救單！", "success");
+    }
+
+    function openShareModal() {
+      const personal = collectExportItems(false);
+      const hasPersonal = personal.nodes.length > 0 || personal.quizzes.length > 0;
+      const text = buildPlainTextSummary(!hasPersonal);
+      document.getElementById("share-textarea").value = text;
+      document.getElementById("share-count").textContent = text.length + " 字（" + (hasPersonal ? "個人盲區" : "自動帶入全章精華") + "）";
+      document.getElementById("btn-native-share").classList.toggle("hidden", !navigator.share);
+      openModal("modal-share");
+    }
+
+    function sendMailto() {
+      const email = (document.getElementById("share-email").value || "").trim();
+      const subject = "【國中自然會考急救單】個人盲區整理";
+      let body = document.getElementById("share-textarea").value || "";
+      if (body.length > 1800) body = body.slice(0, 1750) + "\n\n...（內容較長，建議使用一鍵複製或下載 .txt）";
+      window.location.href = "mailto:" + encodeURIComponent(email) + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      showToast("📧 已嘗試開啟預設信箱！", "info");
+    }
+
+    async function copyShareText() {
+      const ta = document.getElementById("share-textarea");
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(ta.value);
+          showToast("📋 已複製到剪貼簿，可直接貼到 LINE 記事本！", "success");
+          return;
+        }
+      } catch (e) {}
+      ta.select();
+      ta.setSelectionRange(0, 99999);
+      const ok = document.execCommand("copy");
+      showToast(ok ? "📋 已複製到剪貼簿！" : "⚠️ 請手動全選複製", ok ? "success" : "error");
+    }
+
+    async function triggerNativeShare() {
+      if (!navigator.share) return;
+      try {
+        await navigator.share({ title: "國中自然會考盲區急救單", text: document.getElementById("share-textarea").value });
+        showToast("📲 分享成功！", "success");
+      } catch (e) {}
+    }
+
+    function openBackupModal() { openModal("modal-backup"); }
+
+    function exportJsonBackup() {
+      const payload = { app: "CAP_Science_Gift", version: 1, exportedAt: new Date().toISOString(), data: appState };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "會考自然大禮包_學習進度備份.json";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("💾 已下載進度備份檔 (.json)！", "success");
+    }
+
+    function importJsonBackup(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          const imported = parsed.data || parsed;
+          if (!imported.chapters) throw new Error("格式不符");
+          appState = imported;
+          saveState();
+          if (currentChapter) renderChapterAll();
+          else renderLobby();
+          closeModal("modal-backup");
+          showToast("✅ 進度檔匯入成功！", "success");
+        } catch (err) {
+          showToast("❌ 匯入失敗：請選擇正確的 .json 備份檔", "error");
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = "";
+    }
+
+    /* 啟動初始化 */
+    async function initApp() {
+      loadPrefs();
+      loadState();
+      try {
+        const res = await fetch("data/chapters/manifest.json");
+        if (!res.ok) throw new Error("無法載入 manifest.json");
+        manifestData = await res.json();
+        // 預載所有已開放章節，以便大廳顯示精準掌握度
+        const readyChapters = manifestData.chapters.filter(function (c) { return c.status === "ready"; });
+        await Promise.all(readyChapters.map(function (c) { return loadChapterJson(c.id); }));
+        renderLobby();
+      } catch (err) {
+        console.error(err);
+        showToast("❌ 載入課程目錄失敗，請確認已透過本機伺服器開啟網頁", "error");
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>
