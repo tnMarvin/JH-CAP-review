@@ -1,0 +1,374 @@
+{
+  "chapterId": "2A_Ch3",
+  "semester": "2上",
+  "title": "第3章 波動與聲音",
+  "textbookPdf": "2A_Ch3.pdf",
+  "stats": {
+    "totalQuestions": 5,
+    "avgPassRate": 63.4
+  },
+  "mindmap": [
+    {
+      "sectionId": "3-1",
+      "sectionTitle": "3.1 波的傳播與週期、頻率、波速",
+      "nodes": [
+        {
+          "id": "n1",
+          "hint": "力學波 vs. 非力學波（電磁波／光波／重力波）",
+          "content": "波只傳遞「能量」，不傳遞介質（介質只在原處振動）。需要靠介質才能傳播的波稱為「力學波（機械波）」（如水波、繩波、聲波、超聲波）；不需要介質、可在真空中傳播的波稱為「非力學波」（如光波、電磁波、重力波）。",
+          "trap": "超聲波只是頻率高於 20,000 Hz 的「聲波」，一樣需要介質、屬於力學波！光波與重力波皆不需介質，都不屬於力學波（113 Q18）。",
+          "textbookRef": "2上 Ch3 P.70~71、P.77"
+        },
+        {
+          "id": "n2",
+          "hint": "週期 T、頻率 f、振幅與波速公式 v＝f×λ",
+          "content": "週期 T（秒/次）：完成一次完整振動（例如由波峰→平衡點→波谷→平衡點→回到波峰，共 4 個振幅路徑）所需時間；頻率 f＝1/T（單位赫茲 Hz＝次/秒）。波速 v＝波長 λ ÷ 週期 T＝f × λ。",
+          "trap": "判讀繩波高度－時間表格找週期 T 時，別只看「連續兩次高度為 0」就當成一個週期！從平衡點往上再回到平衡點只走了「半個週期（T/2）」，要回到同一高度且「運動方向相同」才是一整個週期 T（111 Q34）。",
+          "textbookRef": "2上 Ch3 P.72~74"
+        }
+      ]
+    },
+    {
+      "sectionId": "3-2",
+      "sectionTitle": "3.2～3.3 聲波傳播、反射與超聲波",
+      "nodes": [
+        {
+          "id": "n3",
+          "hint": "聲波產生、聲速與超聲波（＞20,000 Hz）",
+          "content": "聲音由物體振動產生，屬力學波（真空不能傳聲），常溫乾燥空氣中聲速約 340 m/s（v＝331＋0.6t）。人耳聽覺頻率範圍約 20～20,000 Hz；頻率高於 20,000 Hz 稱為「超聲波」，用於聲納與產檢，人耳因頻率過高而聽不見。",
+          "trap": "孕婦聽不見產檢超聲波是因為「頻率過高（超過 20,000 Hz）」，不是因為波速過快（在同一介質中超聲波與一般聲波波速相同）（114 Q1）。",
+          "textbookRef": "2上 Ch3 P.75~82"
+        }
+      ]
+    },
+    {
+      "sectionId": "3-3",
+      "sectionTitle": "3.4 多變的聲音（響度、音調、音色與分貝）",
+      "nodes": [
+        {
+          "id": "n4",
+          "hint": "聲音三要素與單位（分貝 dB vs. 赫茲 Hz）",
+          "content": "1. 響度（大小聲）：由「振幅」決定，單位「分貝（dB）」，常用來衡量噪音吵雜程度。2. 音調（高低音）：由「頻率」決定，單位「赫茲（Hz）」。3. 音色：由「波形」決定。白噪音在人耳可聽見的各頻率（20～20,000 Hz）上響度大致相同（水平線）。",
+          "trap": "呈現「打鼾聲很吵（響度太大）」要用分貝（dB）；250 Hz 是音調、340 m/s 是聲速、0.004 秒是週期（112 Q13、115 Q16）。",
+          "textbookRef": "2上 Ch3 P.83~87"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "111_Q34",
+      "year": 111,
+      "qNum": 34,
+      "sectionId": "3-1",
+      "difficulty": "中",
+      "passRate": 44.5,
+      "answer": "D",
+      "optionRates": {
+        "A": 11.97,
+        "B": 25.71,
+        "C": 17.66,
+        "D": 44.46
+      },
+      "examImg": "public/exam_imgs/111_Q34.png",
+      "textbookRef": "2上 Ch3 P.72~73 波的性質與週期",
+      "textbookPages": [
+        72,
+        73
+      ],
+      "keywords": [
+        "固定頻率鉛直上下振動",
+        "表(七)",
+        "最可能是此繩波的週期"
+      ],
+      "oneLineBreak": "從表(七)追蹤質點 P 的高度變化：由最高點（或平衡點向上）完整振動一次回到相同高度且相同運動方向所需時間為 3.0×10⁻² s，即為週期 T。",
+      "trapAnalysis": "25.7% 考生選 (B) 1.5×10⁻² s，把「半個週期（從平衡點到再次經過平衡點，或從波峰到波谷）」誤當成完整一個週期！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 25.27,
+          "y": 17.6,
+          "w": 21.4,
+          "h": 5.78,
+          "label": "關鍵字：固定頻率鉛直上下振動",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 48.04,
+          "y": 43.99,
+          "w": 6.21,
+          "h": 6.27,
+          "label": "關鍵字：表(七)",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 21.33,
+          "y": 35.62,
+          "w": 21.41,
+          "h": 5.78,
+          "label": "關鍵字：最可能是此繩波的週期",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "112_Q13",
+      "year": 112,
+      "qNum": 13,
+      "sectionId": "3-3",
+      "difficulty": "中",
+      "passRate": 67.0,
+      "answer": "A",
+      "optionRates": {
+        "A": 67.04,
+        "B": 13.97,
+        "C": 14.87,
+        "D": 4.04
+      },
+      "examImg": "public/exam_imgs/112_Q13.png",
+      "textbookRef": "2上 Ch3 P.81~85 人耳聽覺範圍與響度、頻率",
+      "textbookPages": [
+        82,
+        85
+      ],
+      "keywords": [
+        "人類可聽見的聲波",
+        "在各頻率的響度大致相同",
+        "響度與頻率的關係圖"
+      ],
+      "oneLineBreak": "「人類可聽見」代表頻率範圍落在 20～20,000 Hz 之間；「各頻率響度大致相同」代表響度－頻率圖為水平直線，對應圖 (A)。",
+      "trapAnalysis": "14.9% 選 (C)、14.0% 選 (B)，沒檢查橫軸頻率是否落在人耳聽覺範圍（20～20,000 Hz）內，或誤選斜線。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 27.19,
+          "y": 7.7,
+          "w": 17.26,
+          "h": 4.18,
+          "label": "關鍵字：人類可聽見的聲波",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 51.7,
+          "y": 7.7,
+          "w": 23.48,
+          "h": 4.18,
+          "label": "關鍵字：在各頻率的響度大致相同",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 67.88,
+          "y": 16.4,
+          "w": 19.35,
+          "h": 4.18,
+          "label": "關鍵字：響度與頻率的關係圖",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "113_Q18",
+      "year": 113,
+      "qNum": 18,
+      "sectionId": "3-1",
+      "difficulty": "中",
+      "passRate": 54.1,
+      "answer": "C",
+      "optionRates": {
+        "A": 10.53,
+        "B": 18.75,
+        "C": 54.09,
+        "D": 16.5
+      },
+      "examImg": "public/exam_imgs/113_Q18.png",
+      "textbookRef": "2上 Ch3 P.70~71、P.77 力學波與非力學波",
+      "textbookPages": [
+        70,
+        77
+      ],
+      "keywords": [
+        "關於重力波的報導",
+        "重力波的敘述",
+        "與光波一樣都不屬於力學波"
+      ],
+      "oneLineBreak": "重力波可在外太空真空中傳播（不需要介質），故屬於「非力學波」，與光波、電磁波相同；水波與超聲波皆需介質，屬於力學波。",
+      "trapAnalysis": "18.8% 選 (B) 誤以為電磁波是力學波；16.5% 選 (D) 誤以為超聲波不是力學波（其實超聲波就是高頻聲波，仍需介質）。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 21.66,
+          "y": 14.59,
+          "w": 17.26,
+          "h": 7.43,
+          "label": "關鍵字：關於重力波的報導",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 34.09,
+          "y": 56.48,
+          "w": 13.12,
+          "h": 7.43,
+          "label": "關鍵字：重力波的敘述",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 14.06,
+          "y": 82.32,
+          "w": 25.55,
+          "h": 7.43,
+          "label": "關鍵字：與光波一樣都不屬於力學波",
+          "labelPos": "top",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "114_Q1",
+      "year": 114,
+      "qNum": 1,
+      "sectionId": "3-2",
+      "difficulty": "易",
+      "passRate": 81.5,
+      "answer": "C",
+      "optionRates": {
+        "A": 7.29,
+        "B": 1.82,
+        "C": 81.47,
+        "D": 9.36
+      },
+      "examImg": "public/exam_imgs/114_Q1.png",
+      "textbookRef": "2上 Ch3 P.82 超聲波的定義與應用",
+      "textbookPages": [
+        82
+      ],
+      "keywords": [
+        "使用超聲波來檢查腹中胎兒",
+        "孕婦對超聲波的聽覺感受",
+        "因頻率過高，故孕婦聽不見超聲波"
+      ],
+      "oneLineBreak": "超聲波是指頻率高於人耳聽覺上限（20,000 Hz）的聲波，因此孕婦產檢時因頻率過高而完全聽不見。",
+      "trapAnalysis": "9.4% 考生誤選 (D)「因波速過快而聽不見」，把「超聲波（高頻率）」與「超音速（高速度）」混為一談！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 23.72,
+          "y": 23.77,
+          "w": 25.55,
+          "h": 12.1,
+          "label": "關鍵字：使用超聲波來檢查腹中胎兒",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 88.84,
+          "y": 23.77,
+          "w": 11.04,
+          "h": 12.1,
+          "label": "關鍵字：孕婦對超聲波的聽覺感受",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 14.06,
+          "y": 74.19,
+          "w": 31.76,
+          "h": 12.1,
+          "label": "關鍵字：因頻率過高，故孕婦聽不見超聲波",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "115_Q16",
+      "year": 115,
+      "qNum": 16,
+      "sectionId": "3-3",
+      "difficulty": "中",
+      "passRate": 69.8,
+      "answer": "A",
+      "optionRates": {
+        "A": 69.78,
+        "B": 21.26,
+        "C": 4.86,
+        "D": 4.01
+      },
+      "examImg": "public/exam_imgs/115_Q16.png",
+      "textbookRef": "2上 Ch3 P.85、P.87 響度單位分貝（dB）與噪音",
+      "textbookPages": [
+        85,
+        87
+      ],
+      "keywords": [
+        "打鼾聲吵得無法入眠",
+        "以實際數據來呈現此問題",
+        "你發出70 dB 的打鼾聲"
+      ],
+      "oneLineBreak": "要呈現打鼾聲「很吵（響度太大、造成噪音干擾）」，應使用響度單位「分貝（dB）」，故選 (A) 70 dB。",
+      "trapAnalysis": "21.3% 考生誤選 (B) 250 Hz，混淆了「響度單位分貝（dB）」與「頻率／音調單位赫茲（Hz）」。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 29.35,
+          "y": 10.63,
+          "w": 19.64,
+          "h": 5.76,
+          "label": "關鍵字：打鼾聲吵得無法入眠",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 16.59,
+          "y": 16.63,
+          "w": 11.05,
+          "h": 5.76,
+          "label": "關鍵字：以實際數據來呈現此問題",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 15.3,
+          "y": 76.35,
+          "w": 6.9,
+          "h": 5.76,
+          "label": "關鍵字：你發出70 dB 的打鼾聲",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    }
+  ]
+}

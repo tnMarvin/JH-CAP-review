@@ -1,0 +1,629 @@
+{
+  "chapterId": "2A_Ch1",
+  "semester": "2上",
+  "title": "第1章 基本測量",
+  "textbookPdf": "2A_Ch1.pdf",
+  "stats": {
+    "totalQuestions": 9,
+    "avgPassRate": 61.6
+  },
+  "mindmap": [
+    {
+      "sectionId": "1-1",
+      "sectionTitle": "1.1 長度與體積的測量",
+      "nodes": [
+        {
+          "id": "n1",
+          "hint": "測量結果表示、單位尺度與比例尺判讀",
+          "content": "測量結果＝數字（準確值＋一位估計值）＋單位；多次測量取平均值可減少誤差。常見長度尺度由小到大：原子（約 0.1 nm）＜病毒（數十～數百 nm）＜細菌／粒線體（約 1 μm）＜動植物細胞（數十 μm）＜巨觀天體（月球＜太陽）。",
+          "trap": "利用顯微鏡畫面比例尺估算尺寸時，先比對「物體寬度是比例尺長度的幾倍」，再對應尺度表區分細胞、粒線體、病毒與蛋白質（111 Q8、115 Q6）。",
+          "textbookRef": "2上 Ch1 P.16~18、P.29"
+        },
+        {
+          "id": "n2",
+          "hint": "體積單位與排水法測量不規則固體體積",
+          "content": "常見體積單位：1 L＝1000 mL＝1000 cm³＝1000 c.c.。量筒讀數時視線須與液面中央最低處平齊。不規則固體可用「排水法（放入前後液面刻度差）」測量體積，前提是物體須「不溶於水、不吸水且能完全沒入水中」。",
+          "trap": "會溶於水（如食鹽、方糖）、會吸水（如海綿）或浮在水面未沒入的物體（如保麗龍、軟木塞），皆不適合直接用清水排水法測體積（115 Q18）。",
+          "textbookRef": "2上 Ch1 P.19~20"
+        }
+      ]
+    },
+    {
+      "sectionId": "1-2",
+      "sectionTitle": "1.2 質量與密度的測量",
+      "nodes": [
+        {
+          "id": "n3",
+          "hint": "質量的測量與上皿天平歸零操作",
+          "content": "質量是物體所含物質的總量（不隨地點重力改變），單位常用 g、kg。使用上皿天平前須先放置於水平桌面並「歸零」：指針偏向左邊代表左盤較重，應將左邊校準螺絲向內（右）旋入，或將右邊校準螺絲向外（右）旋出。",
+          "trap": "上皿天平歸零只能旋轉「校準螺絲」，絕不可用手或砝碼夾去撥指針，也不能把兩邊螺絲同時向內旋緊（115 Q1）。",
+          "textbookRef": "2上 Ch1 P.21~23"
+        },
+        {
+          "id": "n4",
+          "hint": "密度公式 D＝M/V 與空心物體、單位比較",
+          "content": "密度 D＝質量 M ÷ 體積 V（常用單位 g/cm³、g/mL），同一種純物質在同溫同壓下密度為定值（純水約 1 g/cm³）。測不規則小石頭密度需用「天平（測質量）」與「量筒（排水法測體積）」。",
+          "trap": "空心純銅球沒入水中，排開水的體積 V 包含內部空心體積（大於純銅實際體積），但天平測得的質量 M 只有銅殼質量，因此算出的平均密度必「小於」純銅密度 8.96 g/cm³（111 Q38、112 Q30、114 Q2）。",
+          "textbookRef": "2上 Ch1 P.24~28 實驗1.2"
+        },
+        {
+          "id": "n5",
+          "hint": "互不相溶液體分層與同能量下質量／體積比較",
+          "content": "兩種互不相溶液體靜止分層時，密度較大的液體沉在下層、密度較小的浮在上層；總質量 M＝D₁V₁＋D₂V₂。比較燃料「單位質量能量」與「單位體積能量」時，產生相同能量所需質量與體積各與其數值成反比。",
+          "trap": "「單位質量能量大」代表產生相同能量時「所需質量較小（較輕）」；「單位體積能量小」代表產生相同能量時「所需體積較大（占空間大）」，別看反方向（114 Q29、114 Q41）。",
+          "textbookRef": "2上 Ch1 P.27~28"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "111_Q8",
+      "year": 111,
+      "qNum": 8,
+      "sectionId": "1-1",
+      "difficulty": "易",
+      "passRate": 77.3,
+      "answer": "B",
+      "optionRates": {
+        "A": 4.82,
+        "B": 77.27,
+        "C": 4.96,
+        "D": 12.88
+      },
+      "examImg": "public/exam_imgs/111_Q8.png",
+      "textbookRef": "2上 Ch1 P.16~17、P.29 長度與尺度比較",
+      "textbookPages": [
+        16,
+        29
+      ],
+      "keywords": [
+        "依照體積大小",
+        "越靠近數線左端的物質，體積越小",
+        "月球、太陽、氫原子、口腔皮膜細胞"
+      ],
+      "oneLineBreak": "體積由小到大依序為：氫原子（最小，微觀原子）＜口腔皮膜細胞（微米級）＜月球（衛星）＜太陽（恆星，最大），對應甲、乙、丙、丁。",
+      "trapAnalysis": "12.9% 考生誤選 (D) 把口腔皮膜細胞排得比氫原子還小，忘了細胞是由無數原子與分子組成的。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 46.32,
+          "y": 19.22,
+          "w": 13.1,
+          "h": 9.59,
+          "label": "關鍵字：依照體積大小",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 41.76,
+          "y": 29.21,
+          "w": 22.02,
+          "h": 9.59,
+          "label": "關鍵字：越靠近數線左端的物質，體積越小",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 13.13,
+          "y": 19.22,
+          "w": 33.88,
+          "h": 9.59,
+          "label": "關鍵字：月球、太陽、氫原子、口腔皮膜細胞",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "111_Q38",
+      "year": 111,
+      "qNum": 38,
+      "sectionId": "1-2",
+      "difficulty": "難",
+      "passRate": 30.6,
+      "answer": "A",
+      "optionRates": {
+        "A": 30.59,
+        "B": 32.41,
+        "C": 23.91,
+        "D": 12.91
+      },
+      "examImg": "public/exam_imgs/111_Q38.png",
+      "textbookRef": "2上 Ch1 P.27~28 密度公式 D＝M/V",
+      "textbookPages": [
+        27,
+        28
+      ],
+      "keywords": [
+        "內部為真空的密閉空心金屬球",
+        "排開水的體積為V",
+        "用天平量測其質量為M"
+      ],
+      "oneLineBreak": "球內為真空（無質量），故天平測得的 M 等於純銅成分的實際質量；但排水法測得的 V＝純銅體積＋內部空心體積（V 大於純銅體積），由 D＝M/V 知分母變大、D＜8.96 g/cm³。",
+      "trapAnalysis": "32.4% 考生誤選 (B) 認為 V 是純銅體積而 M 變小，23.9% 選 (C) 認為 D 變大；切記排水法測到的是「整個球的外觀總體積（含空心）」！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 26.2,
+          "y": 17.48,
+          "w": 28.85,
+          "h": 8.72,
+          "label": "關鍵字：內部為真空的密閉空心金屬球",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 54.39,
+          "y": 26.56,
+          "w": 15.8,
+          "h": 8.72,
+          "label": "關鍵字：排開水的體積為V",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 15.33,
+          "y": 35.63,
+          "w": 9.29,
+          "h": 8.72,
+          "label": "關鍵字：用天平量測其質量為M",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "112_Q30",
+      "year": 112,
+      "qNum": 30,
+      "sectionId": "1-2",
+      "difficulty": "中",
+      "passRate": 52.6,
+      "answer": "C",
+      "optionRates": {
+        "A": 14.62,
+        "B": 15.72,
+        "C": 52.63,
+        "D": 16.87
+      },
+      "examImg": "public/exam_imgs/112_Q30.png",
+      "textbookRef": "2上 Ch1 P.20、P.27~28 體積單位與密度換算",
+      "textbookPages": [
+        20,
+        27
+      ],
+      "keywords": [
+        "1 c.c.＝1 cm3",
+        "黑麻油會浮於水面",
+        "mL 前面的數值應大於g 前面的數值"
+      ],
+      "oneLineBreak": "黑麻油會浮於水面代表其密度 D＜1 g/cm³（即質量 M＜體積 V），且 1 mL＝1 c.c.＝1 cm³，因此同一瓶黑麻油的「mL 數值（體積）」必須大於「g 數值（質量）」，乙牌標示反了。",
+      "trapAnalysis": "16.9% 考生選 (D) 把密度小於 1 時質量與體積數值大小關係搞反；30.3% 選 (A)(B) 混淆了 c.c.（體積單位）與 g（質量單位）。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 77.07,
+          "y": 55.85,
+          "w": 11.25,
+          "h": 5.9,
+          "label": "關鍵字：1 c.c.＝1 cm3",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 24.29,
+          "y": 88.36,
+          "w": 17.26,
+          "h": 5.44,
+          "label": "關鍵字：黑麻油會浮於水面",
+          "labelPos": "top",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 47.6,
+          "y": 87.97,
+          "w": 20.66,
+          "h": 5.9,
+          "label": "關鍵字：mL 前面的數值應大於g 前面的數值",
+          "labelPos": "top",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "114_Q2",
+      "year": 114,
+      "qNum": 2,
+      "sectionId": "1-2",
+      "difficulty": "易",
+      "passRate": 81.3,
+      "answer": "B",
+      "optionRates": {
+        "A": 3.13,
+        "B": 81.34,
+        "C": 2.02,
+        "D": 13.45
+      },
+      "examImg": "public/exam_imgs/114_Q2.png",
+      "textbookRef": "2上 Ch1 P.19、P.22~27 測不規則物體密度器材",
+      "textbookPages": [
+        19,
+        22,
+        27
+      ],
+      "keywords": [
+        "形狀不規則小石頭的密度",
+        "選擇哪兩項來測量",
+        "甲與丙"
+      ],
+      "oneLineBreak": "由密度公式 D＝M/V，測量不規則小石頭密度需要用「天平（測質量 M）」與「裝水之量筒（排水法測體積 V）」，對應器材甲與丙。",
+      "trapAnalysis": "13.5% 考生誤選 (D) 選用直尺或非量測質量／體積之器材，忘了不規則形狀無法用直尺直接算體積。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 49.96,
+          "y": 12.99,
+          "w": 23.48,
+          "h": 6.61,
+          "label": "關鍵字：形狀不規則小石頭的密度",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 78.96,
+          "y": 12.99,
+          "w": 17.26,
+          "h": 6.61,
+          "label": "關鍵字：選擇哪兩項來測量",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 14.06,
+          "y": 79.0,
+          "w": 6.9,
+          "h": 6.61,
+          "label": "關鍵字：甲與丙",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "114_Q29",
+      "year": 114,
+      "qNum": 29,
+      "sectionId": "1-2",
+      "difficulty": "中",
+      "passRate": 53.7,
+      "answer": "D",
+      "optionRates": {
+        "A": 23.78,
+        "B": 7.21,
+        "C": 15.09,
+        "D": 53.74
+      },
+      "examImg": "public/exam_imgs/114_Q29.png",
+      "textbookRef": "2上 Ch1 P.27~28 質量、體積與密度的關係",
+      "textbookPages": [
+        27,
+        28
+      ],
+      "keywords": [
+        "密度不同的X、Y 兩種液體",
+        "互不相溶",
+        "總質量分別為m 甲、m 乙、m 丙"
+      ],
+      "oneLineBreak": "互不相溶液體分層時，下層液體密度大於上層；三支試管裝入液體總體積相等時，密度較大的下層液體所占體積比例越多，總質量就越大，故 m丙＞m甲＞m乙。",
+      "trapAnalysis": "23.8% 考生誤選 (A) 以為總體積一樣、總質量就一樣，忽略了 X 與 Y 兩種液體的密度不同！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 47.8,
+          "y": 18.98,
+          "w": 11.05,
+          "h": 9.67,
+          "label": "關鍵字：密度不同的X、Y 兩種液體",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 39.71,
+          "y": 29.04,
+          "w": 8.98,
+          "h": 9.67,
+          "label": "關鍵字：互不相溶",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 61.93,
+          "y": 39.09,
+          "w": 8.98,
+          "h": 9.67,
+          "label": "關鍵字：總質量分別為m 甲、m 乙、m 丙",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "114_Q41",
+      "year": 114,
+      "qNum": 41,
+      "sectionId": "1-2",
+      "difficulty": "難",
+      "passRate": 30.9,
+      "answer": "D",
+      "optionRates": {
+        "A": 35.92,
+        "B": 11.38,
+        "C": 21.58,
+        "D": 30.94
+      },
+      "examImg": "public/exam_imgs/114_Q41.png",
+      "textbookRef": "2上 Ch1 P.27~28 質量、體積與密度概念應用",
+      "textbookPages": [
+        27,
+        28
+      ],
+      "keywords": [
+        "單位質量與單位體積的燃料燃燒所產生的能量",
+        "產生相同的能量為前提",
+        "液化氫具有下列何種特點"
+      ],
+      "oneLineBreak": "圖中液化氫的「單位質量能量最大」代表產生相同能量時所需質量最少（較輕）；但「單位體積能量最小」代表產生相同能量時所需體積最大（占空間大）。",
+      "trapAnalysis": "高達 35.9% 考生誤選 (A) 完全看反方向，把「單位質量能量大」誤解成「比較重」、把「單位體積能量小」誤解成「占空間小」。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 27.42,
+          "y": 23.37,
+          "w": 11.05,
+          "h": 7.78,
+          "label": "關鍵字：單位質量與單位體積的燃料燃燒所產生的能量",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 29.71,
+          "y": 31.46,
+          "w": 21.41,
+          "h": 7.78,
+          "label": "關鍵字：產生相同的能量為前提",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 19.58,
+          "y": 39.6,
+          "w": 23.48,
+          "h": 7.78,
+          "label": "關鍵字：液化氫具有下列何種特點",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "115_Q1",
+      "year": 115,
+      "qNum": 1,
+      "sectionId": "1-2",
+      "difficulty": "易",
+      "passRate": 80.3,
+      "answer": "A",
+      "optionRates": {
+        "A": 80.26,
+        "B": 10.8,
+        "C": 3.97,
+        "D": 4.91
+      },
+      "examImg": "public/exam_imgs/115_Q1.png",
+      "textbookRef": "2上 Ch1 P.22~23 上皿天平操作與歸零",
+      "textbookPages": [
+        22,
+        23
+      ],
+      "keywords": [
+        "上皿天平靜置於水平桌面",
+        "指針靜止時偏向左邊",
+        "將左邊的校準螺絲向內旋入"
+      ],
+      "oneLineBreak": "上皿天平指針偏向左邊，代表左盤較重、右盤較輕，應將左邊校準螺絲向內（往右）旋入，或將右邊校準螺絲向外（往右）旋出，使重心右移歸零。",
+      "trapAnalysis": "10.8% 考生選 (B) 把兩端螺絲同時向內旋緊，無法調整左右平衡。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 18.78,
+          "y": 22.98,
+          "w": 23.87,
+          "h": 12.46,
+          "label": "關鍵字：上皿天平靜置於水平桌面",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 56.77,
+          "y": 22.98,
+          "w": 19.66,
+          "h": 12.46,
+          "label": "關鍵字：指針靜止時偏向左邊",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 15.3,
+          "y": 48.91,
+          "w": 25.57,
+          "h": 12.46,
+          "label": "關鍵字：將左邊的校準螺絲向內旋入",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "115_Q6",
+      "year": 115,
+      "qNum": 6,
+      "sectionId": "1-1",
+      "difficulty": "易",
+      "passRate": 87.2,
+      "answer": "D",
+      "optionRates": {
+        "A": 3.87,
+        "B": 4.51,
+        "C": 4.37,
+        "D": 87.17
+      },
+      "examImg": "public/exam_imgs/115_Q6.png",
+      "textbookRef": "2上 Ch1 P.16~17、P.29 長度單位與微觀尺度",
+      "textbookPages": [
+        16,
+        29
+      ],
+      "keywords": [
+        "斑馬魚幼魚與其構造和病毒的大小",
+        "透過顯微鏡觀察",
+        "灰色斑塊最可能為下列何者"
+      ],
+      "oneLineBreak": "由圖(四)右下角比例尺換算灰色斑塊的實際寬度約數十微米（μm），對照圖(三)各構造尺度表，最符合「一個細胞」的大小。",
+      "trapAnalysis": "若未先比對圖(四)的比例尺與圖(三)的單位（nm 與 μm 相差 1000 倍），就容易誤選粒線體或病毒。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 24.66,
+          "y": 11.42,
+          "w": 32.73,
+          "h": 6.19,
+          "label": "關鍵字：斑馬魚幼魚與其構造和病毒的大小",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 66.89,
+          "y": 11.42,
+          "w": 15.61,
+          "h": 6.19,
+          "label": "關鍵字：透過顯微鏡觀察",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 35.23,
+          "y": 17.87,
+          "w": 25.55,
+          "h": 6.19,
+          "label": "關鍵字：灰色斑塊最可能為下列何者",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "115_Q18",
+      "year": 115,
+      "qNum": 18,
+      "sectionId": "1-1",
+      "difficulty": "中",
+      "passRate": 60.0,
+      "answer": "A",
+      "optionRates": {
+        "A": 59.98,
+        "B": 32.21,
+        "C": 4.31,
+        "D": 3.4
+      },
+      "examImg": "public/exam_imgs/115_Q18.png",
+      "textbookRef": "2上 Ch1 P.19~20 排水法測量固體體積",
+      "textbookPages": [
+        19,
+        20
+      ],
+      "keywords": [
+        "放入圖(十二)的量筒中",
+        "放入前、後的液面刻度差",
+        "適合以上述方法測量其體積"
+      ],
+      "oneLineBreak": "排水法測體積要求物品「不溶於水、不與水反應且能沒入水中」：(A) 銅片符合條件；(B) 鉀塊遇水會劇烈反應且浮於水面；(C) 食鹽與 (D) 葡萄糖皆易溶於水。",
+      "trapAnalysis": "高達 32.2% 考生誤選 (B) 鉀塊，只覺得它是金屬固體，卻忘了鹼金屬「鉀」遇水會發生劇烈化學反應（且密度小於水）！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 18.72,
+          "y": 17.95,
+          "w": 20.87,
+          "h": 8.68,
+          "label": "關鍵字：放入圖(十二)的量筒中",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 47.27,
+          "y": 17.95,
+          "w": 23.63,
+          "h": 8.68,
+          "label": "關鍵字：放入前、後的液面刻度差",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 24.87,
+          "y": 26.99,
+          "w": 25.55,
+          "h": 8.68,
+          "label": "關鍵字：適合以上述方法測量其體積",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    }
+  ]
+}

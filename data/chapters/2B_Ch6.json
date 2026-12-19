@@ -3,7 +3,10 @@
   "semester": "2下",
   "title": "第6章 力與壓力",
   "textbookPdf": "2B_Ch6.pdf",
-  "stats": { "totalQuestions": 8, "avgPassRate": 47.4 },
+  "stats": {
+    "totalQuestions": 8,
+    "avgPassRate": 47.4
+  },
   "mindmap": [
     {
       "sectionId": "6-1",
@@ -95,13 +98,59 @@
       "difficulty": "易",
       "passRate": 77.0,
       "answer": "B",
-      "optionRates": { "A": 7.68, "B": 77.00, "C": 8.22, "D": 7.03 },
+      "optionRates": {
+        "A": 7.68,
+        "B": 77.0,
+        "C": 8.22,
+        "D": 7.03
+      },
       "examImg": "public/exam_imgs/111_Q7.png",
       "textbookRef": "2下 Ch6 P.181 密閉容器內的氣體壓力",
-      "textbookPages": [181],
-      "keywords": ["不同意小真的論點（氣溫低導致膨脹）", "最不適合用來反駁", "玻璃瓶裝可樂"],
+      "textbookPages": [
+        181
+      ],
+      "keywords": [
+        "不同意小真的論點（氣溫低導致膨脹）",
+        "最不適合用來反駁",
+        "玻璃瓶裝可樂"
+      ],
       "oneLineBreak": "要反駁「氣溫影響」，實驗必須保持「同一種洋芋片包裝」只改溫度或高度；換成不會膨脹的「玻璃瓶」改變了控制變因，無法用來反駁。",
-      "trapAnalysis": "本題結合大氣壓力生活情境與「控制變因」邏輯，只要抓住「最不適合反駁」與「換了材質（玻璃瓶）」即可快速判斷。"
+      "trapAnalysis": "本題結合大氣壓力生活情境與「控制變因」邏輯，只要抓住「最不適合反駁」與「換了材質（玻璃瓶）」即可快速判斷。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 29.02,
+          "y": 53.77,
+          "w": 16.79,
+          "h": 8.72,
+          "label": "關鍵字：不同意小真的論點（氣溫低導致膨脹）",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 60.92,
+          "y": 53.77,
+          "w": 16.79,
+          "h": 8.72,
+          "label": "關鍵字：最不適合用來反駁",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 20.88,
+          "y": 71.99,
+          "w": 12.08,
+          "h": 8.72,
+          "label": "關鍵字：玻璃瓶裝可樂",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
     },
     {
       "id": "111_Q36",
@@ -111,13 +160,60 @@
       "difficulty": "難",
       "passRate": 23.4,
       "answer": "D",
-      "optionRates": { "A": 54.70, "B": 4.97, "C": 16.83, "D": 23.37 },
+      "optionRates": {
+        "A": 54.7,
+        "B": 4.97,
+        "C": 16.83,
+        "D": 23.37
+      },
       "examImg": "public/exam_imgs/111_Q36.png",
       "textbookRef": "2下 Ch6 P.165 圖6-17、P.166~169 實驗6.2",
-      "textbookPages": [165, 169],
-      "keywords": ["無法推動書櫃", "垂直作用於地面的力較大", "最大靜摩擦力較大"],
+      "textbookPages": [
+        165,
+        169
+      ],
+      "keywords": [
+        "無法推動書櫃",
+        "垂直作用於地面的力較大",
+        "最大靜摩擦力較大"
+      ],
       "oneLineBreak": "「推不動」代表靜止，需克服的是「最大靜摩擦力」（與正向力成正比）；若無摩擦力，再重的書櫃只要一點力也能靠 F=ma 產生加速度。",
-      "trapAnalysis": "高達 54.7% 考生選 (A) 兩人均合理，把「質量大難以加速」和「推不動（克服最大靜摩擦力）」混為一談。"
+      "trapAnalysis": "高達 54.7% 考生選 (A) 兩人均合理，把「質量大難以加速」和「推不動（克服最大靜摩擦力）」混為一談。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 64.84,
+          "y": 14.37,
+          "w": 13.12,
+          "h": 7.17,
+          "label": "關鍵字：無法推動書櫃",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 35.84,
+          "y": 44.2,
+          "w": 23.48,
+          "h": 7.17,
+          "label": "關鍵字：垂直作用於地面的力較大",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 79.34,
+          "y": 44.2,
+          "w": 11.05,
+          "h": 7.17,
+          "label": "關鍵字：最大靜摩擦力較大",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
     },
     {
       "id": "112_Q33",
@@ -127,13 +223,60 @@
       "difficulty": "中",
       "passRate": 43.3,
       "answer": "C",
-      "optionRates": { "A": 9.21, "B": 38.01, "C": 43.30, "D": 9.32 },
+      "optionRates": {
+        "A": 9.21,
+        "B": 38.01,
+        "C": 43.3,
+        "D": 9.32
+      },
       "examImg": "public/exam_imgs/112_Q33.png",
       "textbookRef": "2下 Ch6 P.168~169 最大靜摩擦力與動摩擦力",
-      "textbookPages": [168, 169],
-      "keywords": ["外力 200 靜止不動", "外力 300 摩擦力 250 等加速度運動", "最大靜摩擦力 fs"],
+      "textbookPages": [
+        168,
+        169
+      ],
+      "keywords": [
+        "外力 200 靜止不動",
+        "外力 300 摩擦力 250 等加速度運動",
+        "最大靜摩擦力 fs"
+      ],
       "oneLineBreak": "動摩擦力為 250 gw，而最大靜摩擦力必「大於動摩擦力（＞250）」，且外力 300 時已開始加速，故必「小於 300」，即 250 ＜ fs ＜ 300。",
-      "trapAnalysis": "38.0% 考生誤選 (B) 200 ＜ fs ＜ 250，忘了最大靜摩擦力一定要大於動摩擦力（250 gw）。"
+      "trapAnalysis": "38.0% 考生誤選 (B) 200 ＜ fs ＜ 250，忘了最大靜摩擦力一定要大於動摩擦力（250 gw）。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 17.81,
+          "y": 44.38,
+          "w": 3.8,
+          "h": 9.85,
+          "label": "關鍵字：外力 200 靜止不動",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 25.93,
+          "y": 63.25,
+          "w": 3.8,
+          "h": 9.85,
+          "label": "關鍵字：外力 300 摩擦力 250 等加速度運動",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 66.27,
+          "y": 26.17,
+          "w": 13.12,
+          "h": 9.07,
+          "label": "關鍵字：最大靜摩擦力 fs",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
     },
     {
       "id": "113_Q16",
@@ -143,13 +286,60 @@
       "difficulty": "中",
       "passRate": 50.0,
       "answer": "B",
-      "optionRates": { "A": 5.52, "B": 49.97, "C": 26.08, "D": 18.31 },
+      "optionRates": {
+        "A": 5.52,
+        "B": 49.97,
+        "C": 26.08,
+        "D": 18.31
+      },
       "examImg": "public/exam_imgs/113_Q16.png",
       "textbookRef": "2下 Ch6 P.172~173 認識壓力",
-      "textbookPages": [172, 173],
-      "keywords": ["1 psi = 1 磅力 / 平方英寸", "磅力為力的單位", "英寸為長度的單位"],
+      "textbookPages": [
+        172,
+        173
+      ],
+      "keywords": [
+        "1 psi = 1 磅力 / 平方英寸",
+        "磅力為力的單位",
+        "英寸為長度的單位"
+      ],
       "oneLineBreak": "把單位翻譯成公式：力 ÷ 面積（長度的平方）＝ 壓力（P = F ÷ A），直接鎖定「胎內的氣體壓力」。",
-      "trapAnalysis": "26.1% 考生看到「力」就直接誤選 (C) 推力，忽略了分母還除以「面積」。"
+      "trapAnalysis": "26.1% 考生看到「力」就直接誤選 (C) 推力，忽略了分母還除以「面積」。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 39.03,
+          "y": 36.28,
+          "w": 9.1,
+          "h": 8.32,
+          "label": "關鍵字：1 psi = 1 磅力 / 平方英寸",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 53.75,
+          "y": 32.05,
+          "w": 15.19,
+          "h": 7.72,
+          "label": "關鍵字：磅力為力的單位",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 11.31,
+          "y": 45.15,
+          "w": 11.05,
+          "h": 7.72,
+          "label": "關鍵字：英寸為長度的單位",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
     },
     {
       "id": "113_Q34",
@@ -159,13 +349,60 @@
       "difficulty": "中",
       "passRate": 42.9,
       "answer": "B",
-      "optionRates": { "A": 19.54, "B": 42.90, "C": 23.34, "D": 14.08 },
+      "optionRates": {
+        "A": 19.54,
+        "B": 42.9,
+        "C": 23.34,
+        "D": 14.08
+      },
       "examImg": "public/exam_imgs/113_Q34.png",
       "textbookRef": "2下 Ch6 P.188~189 沉體與浮體",
-      "textbookPages": [188, 189],
-      "keywords": ["水的密度為 1.0 g/cm³", "靜止平衡後", "液面下的體積最大"],
+      "textbookPages": [
+        188,
+        189
+      ],
+      "keywords": [
+        "水的密度為 1.0 g/cm³",
+        "靜止平衡後",
+        "液面下的體積最大"
+      ],
       "oneLineBreak": "先看密度判沉浮：甲(0.5)浮體，V下 = 40 × 0.5 = 20；乙(1.0)、丙(2.0)、丁(3.0)皆完全沒入水中，V下分別為 30、20、10，故乙最大。",
-      "trapAnalysis": "23.3% 考生選 (C) 丙、19.5% 選 (A) 甲，不是忘了甲只沉一半，就是把「密度大」誤以為「排開體積大」。"
+      "trapAnalysis": "23.3% 考生選 (C) 丙、19.5% 選 (A) 甲，不是忘了甲只沉一半，就是把「密度大」誤以為「排開體積大」。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 78.41,
+          "y": 18.99,
+          "w": 10.78,
+          "h": 8.67,
+          "label": "關鍵字：水的密度為 1.0 g/cm³",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 85.19,
+          "y": 28.01,
+          "w": 11.07,
+          "h": 8.67,
+          "label": "關鍵字：靜止平衡後",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 23.74,
+          "y": 37.03,
+          "w": 17.26,
+          "h": 8.67,
+          "label": "關鍵字：液面下的體積最大",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
     },
     {
       "id": "114_Q18",
@@ -175,13 +412,60 @@
       "difficulty": "中",
       "passRate": 58.7,
       "answer": "C",
-      "optionRates": { "A": 10.36, "B": 11.73, "C": 58.69, "D": 19.11 },
+      "optionRates": {
+        "A": 10.36,
+        "B": 11.73,
+        "C": 58.69,
+        "D": 19.11
+      },
       "examImg": "public/exam_imgs/114_Q18.png",
       "textbookRef": "2下 Ch6 P.168~169 摩擦力與外力關係圖",
-      "textbookPages": [168, 169],
-      "keywords": ["摩擦力(f)與外力(F)的關係圖", "最高點 400 gw", "外力 F 小於 400 gw"],
+      "textbookPages": [
+        168,
+        169
+      ],
+      "keywords": [
+        "摩擦力(f)與外力(F)的關係圖",
+        "最高點 400 gw",
+        "外力 F 小於 400 gw"
+      ],
       "oneLineBreak": "圖中尖峰 400 gw 才是最大靜摩擦力；當外力＜400 gw 時物體靜止，靜摩擦力＝外力，因此外力越小、靜摩擦力也越小。",
-      "trapAnalysis": "19.1% 考生選 (D)，誤以為外力大於 400 gw 後動摩擦力會繼續增加（圖上明明是水平線定值 300 gw）。"
+      "trapAnalysis": "19.1% 考生選 (D)，誤以為外力大於 400 gw 後動摩擦力會繼續增加（圖上明明是水平線定值 300 gw）。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 17.98,
+          "y": 15.56,
+          "w": 8.97,
+          "h": 5.18,
+          "label": "關鍵字：摩擦力(f)與外力(F)的關係圖",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 27.12,
+          "y": 88.58,
+          "w": 3.8,
+          "h": 5.62,
+          "label": "關鍵字：最高點 400 gw",
+          "labelPos": "top",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 27.24,
+          "y": 93.97,
+          "w": 3.8,
+          "h": 5.62,
+          "label": "關鍵字：外力 F 小於 400 gw",
+          "labelPos": "top",
+          "manual": false
+        }
+      ]
     },
     {
       "id": "115_Q32",
@@ -191,13 +475,60 @@
       "difficulty": "難",
       "passRate": 38.2,
       "answer": "B",
-      "optionRates": { "A": 32.58, "B": 38.22, "C": 16.34, "D": 12.69 },
+      "optionRates": {
+        "A": 32.58,
+        "B": 38.22,
+        "C": 16.34,
+        "D": 12.69
+      },
       "examImg": "public/exam_imgs/115_Q32.png",
       "textbookRef": "2下 Ch6 P.172~173 固體壓力公式",
-      "textbookPages": [172, 173],
-      "keywords": ["密度均勻的長方體", "高原本 10 cm", "最後將高截去 2 cm"],
+      "textbookPages": [
+        172,
+        173
+      ],
+      "keywords": [
+        "密度均勻的長方體",
+        "高原本 10 cm",
+        "最後將高截去 2 cm"
+      ],
       "oneLineBreak": "均勻長方體壓力 P = h × D，切長切寬（甲、乙）壓力都不變！只需看高度從 10 cm 變成 8 cm，壓力變為 8/10 = 4/5 P。",
-      "trapAnalysis": "32.6% 考生選 (A) 4/15 P，只算了「剩餘體積（重量）」變成原來的 4/15，卻忘了「底面積」也同步縮小了！"
+      "trapAnalysis": "32.6% 考生選 (A) 4/15 P，只算了「剩餘體積（重量）」變成原來的 4/15，卻忘了「底面積」也同步縮小了！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 16.59,
+          "y": 12.59,
+          "w": 17.26,
+          "h": 6.83,
+          "label": "關鍵字：密度均勻的長方體",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 70.97,
+          "y": 12.09,
+          "w": 2.76,
+          "h": 7.41,
+          "label": "關鍵字：高原本 10 cm",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 22.91,
+          "y": 26.79,
+          "w": 13.26,
+          "h": 6.83,
+          "label": "關鍵字：最後將高截去 2 cm",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
     },
     {
       "id": "115_Q33",
@@ -207,13 +538,60 @@
       "difficulty": "中",
       "passRate": 45.5,
       "answer": "B",
-      "optionRates": { "A": 8.00, "B": 45.51, "C": 11.95, "D": 34.42 },
+      "optionRates": {
+        "A": 8.0,
+        "B": 45.51,
+        "C": 11.95,
+        "D": 34.42
+      },
       "examImg": "public/exam_imgs/115_Q33.png",
       "textbookRef": "2下 Ch6 P.188~189 阿基米德原理",
-      "textbookPages": [188, 189],
-      "keywords": ["碗體為實心", "陶瓷的密度大於水", "碗內外的水面高度"],
+      "textbookPages": [
+        188,
+        189
+      ],
+      "keywords": [
+        "碗體為實心",
+        "陶瓷的密度大於水",
+        "碗內外的水面高度"
+      ],
       "oneLineBreak": "碗＋碗內水能浮著，代表「排開總水重＝碗重＋內水重」；因為陶瓷比水重，碗外水面一定要「高於」碗內水面，故甲、乙兩圖都不合理。",
-      "trapAnalysis": "34.4% 考生誤選 (D) 乙合理，以為碗內外水面齊平就能平衡，忽略了碗體本身密度大於水，需要額外排開體積來支撐碗重。"
+      "trapAnalysis": "34.4% 考生誤選 (D) 乙合理，以為碗內外水面齊平就能平衡，忽略了碗體本身密度大於水，需要額外排開體積來支撐碗重。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 56.04,
+          "y": 17.15,
+          "w": 11.05,
+          "h": 9.3,
+          "label": "關鍵字：碗體為實心",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 42.01,
+          "y": 26.83,
+          "w": 17.53,
+          "h": 9.3,
+          "label": "關鍵字：陶瓷的密度大於水",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 67.35,
+          "y": 26.83,
+          "w": 17.54,
+          "h": 9.3,
+          "label": "關鍵字：碗內外的水面高度",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
     }
   ]
 }

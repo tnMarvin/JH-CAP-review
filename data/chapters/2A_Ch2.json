@@ -1,0 +1,825 @@
+{
+  "chapterId": "2A_Ch2",
+  "semester": "2上",
+  "title": "第2章 物質的世界",
+  "textbookPdf": "2A_Ch2.pdf",
+  "stats": {
+    "totalQuestions": 12,
+    "avgPassRate": 54.3
+  },
+  "mindmap": [
+    {
+      "sectionId": "2-1",
+      "sectionTitle": "2.1 認識物質（變化、純物質與混合物分離）",
+      "nodes": [
+        {
+          "id": "n1",
+          "hint": "物理變化 vs. 化學變化",
+          "content": "物理變化只改變物質的外觀、形狀或狀態，本質不變且「沒有產生新物質」（如三態變化、溶解、混合染色）。化學變化會改變物質本質並「產生新物質」（如燃燒、生鏽、食物腐壞變質）。",
+          "trap": "鮮奶油加色素「變色」仍維持原本性質，屬於物理變化；鮮奶油「腐壞變質」產生新物質，才是化學變化（111 Q9）。",
+          "textbookRef": "2上 Ch2 P.36~37"
+        },
+        {
+          "id": "n2",
+          "hint": "純物質與混合物的分離（溶解過濾、蒸發結晶、沸點差異）",
+          "content": "純物質具有固定的熔點、沸點與密度；混合物則無固定特性，可利用成分的「物理性質差異」分離：對水溶解度不同用「溶解過濾法」、沸點不同用「加熱蒸發／蒸餾」、色素附著力不同用「濾紙色層分析法」。",
+          "trap": "分離三種固體混合物時，先找「唯一不溶於水」或「唯一溶於水」者做溶解過濾，再用沸點差異加熱分離其餘兩種（112 Q41）。",
+          "textbookRef": "2上 Ch2 P.38~42 實驗2.1"
+        }
+      ]
+    },
+    {
+      "sectionId": "2-2",
+      "sectionTitle": "2.2 水溶液與濃度表示法",
+      "nodes": [
+        {
+          "id": "n3",
+          "hint": "重量百分率濃度（%）與體積百分率濃度",
+          "content": "溶液＝溶質＋溶劑。重量百分率濃度 P%＝（溶質質量 ÷ 溶液總質量）× 100%，分母一定要用「溶質＋溶劑」，不可只用溶劑（水）質量！",
+          "trap": "20 g 糖加 20 g 水，溶液總重是 40 g（濃度 50%）；30 g 糖加 20 g 水，總重是 50 g（濃度 60%），濃度比是 5：6，別直接拿糖重 20：30 寫成 2：3（115 Q36）。",
+          "textbookRef": "2上 Ch2 P.43~47"
+        },
+        {
+          "id": "n4",
+          "hint": "百萬分點濃度（ppm）與溶液換算邏輯",
+          "content": "極稀薄水溶液常用 ppm 表示：1 ppm＝每 100 萬克（1000 公斤）溶液含 1 克溶質＝每 1000 克（1 公斤）溶液含 1 毫克（mg）溶質（稀水溶液約為 1 mg/L）。",
+          "trap": "看到「每 1000 g 溶液含 30 mg」直接對應 30 ppm！若要從泳池安賽蜜總質量反推尿液體積，必須知道「尿液中安賽蜜的平均濃度」（113 Q32、114 Q11）。",
+          "textbookRef": "2上 Ch2 P.46~47"
+        }
+      ]
+    },
+    {
+      "sectionId": "2-3",
+      "sectionTitle": "2.3 空氣的組成與常見氣體性質、製備",
+      "nodes": [
+        {
+          "id": "n5",
+          "hint": "空氣組成比例與氮氣（N₂）、氧氣（O₂）特性",
+          "content": "乾燥空氣體積組成：氮氣約 78%（活性極小、常溫不易反應，可用於防氧化填充氣體）、氧氣約 21%（具助燃性、可使餘燼線香復燃）、氬氣約 0.9%、二氧化碳約 0.04%。",
+          "trap": "因大氣中 O₂ 濃度（約 21%）遠高於 CO₂（約 0.04%），當兩者因光合／呼吸作用增減相同分子數時，O₂ 的「變化百分比」會比 CO₂ 小很多（111 Q3、112 Q40、113 Q50、115 Q49）。",
+          "textbookRef": "2上 Ch2 P.48~50"
+        },
+        {
+          "id": "n6",
+          "hint": "氧氣與二氧化碳的製備與檢驗方法",
+          "content": "氧氣製備：雙氧水（過氧化氫）加二氧化錳催化分解（排水集氣法）；檢驗：使帶餘燼線香復燃。二氧化碳製備：稀鹽酸加大理石（碳酸鈣）；檢驗：通入澄清石灰水產生白色碳酸鈣沉澱而變混濁。",
+          "trap": "檢驗發酵是否產生 CO₂ 須用「澄清石灰水變混濁」，不可用線香燃燒（線香持續燃燒是檢測助燃性氣體 O₂，CO₂ 反而會使線香熄滅）；二氧化碳溶於水可與鈣離子反應產生難溶碳酸鹽而固化（111 Q43、114 Q19、115 Q48）。",
+          "textbookRef": "2上 Ch2 P.49~54 實驗2.2"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "111_Q3",
+      "year": 111,
+      "qNum": 3,
+      "sectionId": "2-3",
+      "difficulty": "易",
+      "passRate": 83.8,
+      "answer": "D",
+      "optionRates": {
+        "A": 10.06,
+        "B": 3.96,
+        "C": 2.13,
+        "D": 83.78
+      },
+      "examImg": "public/exam_imgs/111_Q3.png",
+      "textbookRef": "2上 Ch2 P.48 空氣中氣體的性質（氮氣）",
+      "textbookPages": [
+        48
+      ],
+      "keywords": [
+        "充滿氮氣的密閉容器",
+        "防止畫冊氧化",
+        "活性較小"
+      ],
+      "oneLineBreak": "氮氣在常溫下化學性質非常穩定（活性較小），不易與其他物質發生反應，因此常用於填充食品包裝或珍貴文物容器以隔絕氧氣、防止氧化。",
+      "trapAnalysis": "10.1% 考生誤選 (A) 密度較大；防止氧化看的是「化學活性小（不易反應）」，而非密度。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 37.91,
+          "y": 24.01,
+          "w": 19.33,
+          "h": 11.98,
+          "label": "關鍵字：充滿氮氣的密閉容器",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 62.4,
+          "y": 24.01,
+          "w": 13.12,
+          "h": 11.98,
+          "label": "關鍵字：防止畫冊氧化",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 13.83,
+          "y": 86.34,
+          "w": 8.98,
+          "h": 11.98,
+          "label": "關鍵字：活性較小",
+          "labelPos": "top",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "111_Q9",
+      "year": 111,
+      "qNum": 9,
+      "sectionId": "2-1",
+      "difficulty": "中",
+      "passRate": 69.0,
+      "answer": "C",
+      "optionRates": {
+        "A": 15.17,
+        "B": 5.8,
+        "C": 68.96,
+        "D": 10.0
+      },
+      "examImg": "public/exam_imgs/111_Q9.png",
+      "textbookRef": "2上 Ch2 P.36~37 物理變化與化學變化",
+      "textbookPages": [
+        36,
+        37
+      ],
+      "keywords": [
+        "鮮奶油仍維持原本的性質",
+        "防止鮮奶油腐壞變質",
+        "只有後者是化學變化"
+      ],
+      "oneLineBreak": "加入色素混合使鮮奶油「變色」時，題幹明言「仍維持原本性質」，無新物質生成屬物理變化；「腐壞變質」本質改變且產生新物質，才是化學變化。",
+      "trapAnalysis": "15.2% 考生選 (A) 看到「顏色變化」就反射性以為是化學變化，忽略了單純加入色素染色並沒有產生新物質。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 15.2,
+          "y": 32.45,
+          "w": 11.18,
+          "h": 10.65,
+          "label": "關鍵字：鮮奶油仍維持原本的性質",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 53.07,
+          "y": 32.45,
+          "w": 19.61,
+          "h": 10.65,
+          "label": "關鍵字：防止鮮奶油腐壞變質",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 13.73,
+          "y": 76.77,
+          "w": 19.33,
+          "h": 10.65,
+          "label": "關鍵字：只有後者是化學變化",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "111_Q43",
+      "year": 111,
+      "qNum": 43,
+      "sectionId": "2-3",
+      "difficulty": "中",
+      "passRate": 47.3,
+      "answer": "C",
+      "optionRates": {
+        "A": 26.45,
+        "B": 9.1,
+        "C": 47.32,
+        "D": 16.97
+      },
+      "examImg": "public/exam_imgs/111_Q43.png",
+      "textbookRef": "2上 Ch2 P.49~52 氧氣與二氧化碳的檢驗",
+      "textbookPages": [
+        49,
+        52
+      ],
+      "keywords": [
+        "澄清石灰水溶液，搖晃後，若變混濁",
+        "有火焰的線香放入集氣瓶內",
+        "只有牧牧合理"
+      ],
+      "oneLineBreak": "發酵作用產生的是二氧化碳（不助燃、會使澄清石灰水變混濁），故牧牧用澄清石灰水檢測合理；小歡想用線香持續燃燒（測助燃性氣體）來推測發酵則不合理。",
+      "trapAnalysis": "26.5% 考生選 (A) 兩人皆合理，沒看清小歡寫的「線香持續燃燒表示有助燃性氣體」與發酵產生的二氧化碳性質（不可燃、不助燃）相反。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 55.86,
+          "y": 20.76,
+          "w": 33.83,
+          "h": 6.82,
+          "label": "關鍵字：澄清石灰水溶液，搖晃後，若變混濁",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 37.22,
+          "y": 34.94,
+          "w": 25.55,
+          "h": 6.82,
+          "label": "關鍵字：有火焰的線香放入集氣瓶內",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 13.73,
+          "y": 70.45,
+          "w": 13.12,
+          "h": 6.82,
+          "label": "關鍵字：只有牧牧合理",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "112_Q40",
+      "year": 112,
+      "qNum": 40,
+      "sectionId": "2-3",
+      "difficulty": "中",
+      "passRate": 52.4,
+      "answer": "A",
+      "optionRates": {
+        "A": 52.37,
+        "B": 11.94,
+        "C": 18.51,
+        "D": 17.01
+      },
+      "examImg": "public/exam_imgs/112_Q40.png",
+      "textbookRef": "2上 Ch2 P.48 氮氣的含量與穩定性質",
+      "textbookPages": [
+        48
+      ],
+      "keywords": [
+        "氮氣和池水中的氯會反應產生有毒的三氯化氮",
+        "不是三氯化氮的理由",
+        "空氣中有大量氮氣"
+      ],
+      "oneLineBreak": "空氣中原本就有約 78% 的氮氣隨時與泳池含氯池水接觸，若氮氣真的會輕易與氯反應產生毒氣，一般泳池早就會天天出事，故 (A) 最能反駁該論點。",
+      "trapAnalysis": "18.5% 選 (C)、17.0% 選 (D)，這些選項反而是在支持「容易產生三氯化氮」，與題幹要找「不是三氯化氮的理由」方向相反。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 51.26,
+          "y": 33.0,
+          "w": 42.12,
+          "h": 7.63,
+          "label": "關鍵字：氮氣和池水中的氯會反應產生有毒的三氯化氮",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 33.76,
+          "y": 59.86,
+          "w": 19.33,
+          "h": 7.63,
+          "label": "關鍵字：不是三氯化氮的理由",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 13.83,
+          "y": 67.86,
+          "w": 17.26,
+          "h": 7.63,
+          "label": "關鍵字：空氣中有大量氮氣",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "112_Q41",
+      "year": 112,
+      "qNum": 41,
+      "sectionId": "2-1",
+      "difficulty": "中",
+      "passRate": 51.6,
+      "answer": "A",
+      "optionRates": {
+        "A": 51.6,
+        "B": 12.43,
+        "C": 15.64,
+        "D": 20.16
+      },
+      "examImg": "public/exam_imgs/112_Q41.png",
+      "textbookRef": "2上 Ch2 P.39~41 實驗2.1 混合物的分離",
+      "textbookPages": [
+        39,
+        40,
+        41
+      ],
+      "keywords": [
+        "對水的溶解情形及沸點",
+        "兩步驟(加熱、加水過濾)",
+        "步驟一是加水過濾"
+      ],
+      "oneLineBreak": "表(六)中僅丙難溶於水、甲乙可溶：步驟一「加水過濾」分出難溶的丙（○），濾液留下可溶的甲＋乙（◆＋▲），故 ◆ 可能是甲；步驟二再加熱至介於乙（238℃）與甲（1465℃）沸點之間分離。",
+      "trapAnalysis": "20.2% 考生選 (D)，忘了加熱至 1500℃ 高於甲（1465℃）與乙（238℃）兩者的沸點，會同時汽化無法分離！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 43.99,
+          "y": 11.8,
+          "w": 21.4,
+          "h": 6.4,
+          "label": "關鍵字：對水的溶解情形及沸點",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 29.62,
+          "y": 18.0,
+          "w": 22.78,
+          "h": 6.95,
+          "label": "關鍵字：兩步驟(加熱、加水過濾)",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 26.97,
+          "y": 72.98,
+          "w": 17.26,
+          "h": 6.4,
+          "label": "關鍵字：步驟一是加水過濾",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "113_Q32",
+      "year": 113,
+      "qNum": 32,
+      "sectionId": "2-2",
+      "difficulty": "難",
+      "passRate": 39.1,
+      "answer": "D",
+      "optionRates": {
+        "A": 19.04,
+        "B": 9.27,
+        "C": 32.44,
+        "D": 39.11
+      },
+      "examImg": "public/exam_imgs/113_Q32.png",
+      "textbookRef": "2上 Ch2 P.45~47 水溶液濃度與換算",
+      "textbookPages": [
+        45,
+        46
+      ],
+      "keywords": [
+        "84 萬公升游泳池的安賽蜜濃度",
+        "含有75 公升的尿液",
+        "加拿大人尿液中安賽蜜的平均濃度"
+      ],
+      "oneLineBreak": "已知泳池總體積（84 萬 L）與安賽蜜濃度（g/L），相乘即可算出泳池內「安賽蜜總質量」；要再換算成「尿液體積（L）」，必須除以「尿液中安賽蜜的平均濃度（g/L）」。",
+      "trapAnalysis": "高達 32.4% 考生誤選 (C)，忘了泳池安賽蜜總質量已經能直接從題目給的「體積 × 濃度」算出來，不需要另外參考資料！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 34.74,
+          "y": 34.0,
+          "w": 28.28,
+          "h": 9.05,
+          "label": "關鍵字：84 萬公升游泳池的安賽蜜濃度",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 34.09,
+          "y": 43.34,
+          "w": 4.83,
+          "h": 8.34,
+          "label": "關鍵字：含有75 公升的尿液",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 14.17,
+          "y": 90.03,
+          "w": 31.78,
+          "h": 8.34,
+          "label": "關鍵字：加拿大人尿液中安賽蜜的平均濃度",
+          "labelPos": "top",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "113_Q50",
+      "year": 113,
+      "qNum": 50,
+      "sectionId": "2-3",
+      "difficulty": "難",
+      "passRate": 35.1,
+      "answer": "C",
+      "optionRates": {
+        "A": 18.73,
+        "B": 15.73,
+        "C": 35.11,
+        "D": 29.73
+      },
+      "examImg": "public/exam_imgs/113_Q50.png",
+      "textbookRef": "2上 Ch2 P.48 空氣組成比例（O₂ 約 21%、CO₂ 約 0.04%）",
+      "textbookPages": [
+        48
+      ],
+      "keywords": [
+        "氧氣的濃度也會有週期性變化",
+        "變化百分比與理由",
+        "大氣中O2 的濃度比CO2 高得多"
+      ],
+      "oneLineBreak": "光合作用與呼吸作用消耗／產生的 O₂ 與 CO₂ 分子數相當，但大氣中 O₂ 原本濃度（約 21%）比 CO₂（約 0.04%）高出數百倍，分母極大，故 O₂ 的「變化百分比」會比 CO₂（2～3%）小很多。",
+      "trapAnalysis": "29.7% 考生選 (D) 知道 O₂ 濃度高得多，卻忘了「變化百分比＝變化量 ÷ 原本濃度」，分母越大、百分比越小！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 21.66,
+          "y": 27.18,
+          "w": 27.62,
+          "h": 13.84,
+          "label": "關鍵字：氧氣的濃度也會有週期性變化",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 54.81,
+          "y": 27.18,
+          "w": 17.26,
+          "h": 13.84,
+          "label": "關鍵字：變化百分比與理由",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 16.13,
+          "y": 70.38,
+          "w": 6.9,
+          "h": 13.84,
+          "label": "關鍵字：大氣中O2 的濃度比CO2 高得多",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "114_Q11",
+      "year": 114,
+      "qNum": 11,
+      "sectionId": "2-2",
+      "difficulty": "易",
+      "passRate": 71.0,
+      "answer": "C",
+      "optionRates": {
+        "A": 12.73,
+        "B": 8.49,
+        "C": 70.96,
+        "D": 7.72
+      },
+      "examImg": "public/exam_imgs/114_Q11.png",
+      "textbookRef": "2上 Ch2 P.46~47 百萬分點濃度（ppm）",
+      "textbookPages": [
+        46,
+        47
+      ],
+      "keywords": [
+        "每1000 g 的溶液中含有30 mg",
+        "30 ppm",
+        "濃度只要達到"
+      ],
+      "oneLineBreak": "1 ppm 定義為每 1000 g（1 kg）溶液中含有 1 mg 溶質（百萬分之一），因此每 1000 g 溶液含有 30 mg 溶質即為「30 ppm」。",
+      "trapAnalysis": "12.7% 考生選 (A) 30%，沒注意分子單位是「毫克（mg）」而非「公克（g）」，30 mg ÷ 1000 g＝0.003%＝30 ppm。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 52.72,
+          "y": 34.05,
+          "w": 2.76,
+          "h": 11.34,
+          "label": "關鍵字：每1000 g 的溶液中含有30 mg",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 14.57,
+          "y": 77.6,
+          "w": 6.96,
+          "h": 12.31,
+          "label": "關鍵字：30 ppm",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 25.79,
+          "y": 34.05,
+          "w": 13.12,
+          "h": 11.34,
+          "label": "關鍵字：濃度只要達到",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "114_Q19",
+      "year": 114,
+      "qNum": 19,
+      "sectionId": "2-3",
+      "difficulty": "中",
+      "passRate": 60.4,
+      "answer": "C",
+      "optionRates": {
+        "A": 8.69,
+        "B": 13.48,
+        "C": 60.4,
+        "D": 17.3
+      },
+      "examImg": "public/exam_imgs/114_Q19.png",
+      "textbookRef": "2上 Ch2 P.52 二氧化碳的性質與碳酸鈣沉澱",
+      "textbookPages": [
+        52
+      ],
+      "keywords": [
+        "和鈣、鎂等離子反應而「固化」",
+        "填充岩層空隙",
+        "難溶於水的碳酸鹽"
+      ],
+      "oneLineBreak": "二氧化碳溶於水形成氣泡水後，可與岩層中的鈣、鎂離子反應產生「難溶於水的碳酸鹽（如碳酸鈣）」沉澱固化，原理與二氧化碳使澄清石灰水變混濁相同。",
+      "trapAnalysis": "17.3% 考生選 (D) 忽略題幹明確寫的是「鈣、鎂離子」且要「固化（難溶於水）」，不是易溶於水的鈉鹽；13.5% 選 (B) 未直接解釋固化沉澱機制。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 67.36,
+          "y": 35.52,
+          "w": 29.74,
+          "h": 8.78,
+          "label": "關鍵字：和鈣、鎂等離子反應而「固化」",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 13.36,
+          "y": 44.7,
+          "w": 13.12,
+          "h": 8.78,
+          "label": "關鍵字：填充岩層空隙",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 32.7,
+          "y": 81.24,
+          "w": 17.26,
+          "h": 8.78,
+          "label": "關鍵字：難溶於水的碳酸鹽",
+          "labelPos": "top",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "115_Q36",
+      "year": 115,
+      "qNum": 36,
+      "sectionId": "2-2",
+      "difficulty": "中",
+      "passRate": 45.5,
+      "answer": "D",
+      "optionRates": {
+        "A": 8.17,
+        "B": 32.64,
+        "C": 13.57,
+        "D": 45.49
+      },
+      "examImg": "public/exam_imgs/115_Q36.png",
+      "textbookRef": "2上 Ch2 P.46 重量百分率濃度計算",
+      "textbookPages": [
+        46
+      ],
+      "keywords": [
+        "20 g 蔗糖置入20 g 水中",
+        "30 g 蔗糖置入20 g 水中",
+        "重量百分率濃度比"
+      ],
+      "oneLineBreak": "甲杯濃度＝20÷(20＋20)＝50%；乙杯濃度＝30÷(30＋20)＝60%，兩杯重量百分率濃度比＝50%：60%＝5：6。",
+      "trapAnalysis": "高達 32.6% 考生誤選 (B) 2：3，直接把溶質質量 20：30 當成濃度比，忘了重量百分率濃度的分母是「溶質＋水」的溶液總質量！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 15.18,
+          "y": 19.55,
+          "w": 13.37,
+          "h": 11.98,
+          "label": "關鍵字：20 g 蔗糖置入20 g 水中",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 70.87,
+          "y": 19.55,
+          "w": 13.37,
+          "h": 11.98,
+          "label": "關鍵字：30 g 蔗糖置入20 g 水中",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 82.11,
+          "y": 31.83,
+          "w": 17.54,
+          "h": 11.03,
+          "label": "關鍵字：重量百分率濃度比",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "115_Q48",
+      "year": 115,
+      "qNum": 48,
+      "sectionId": "2-3",
+      "difficulty": "中",
+      "passRate": 59.4,
+      "answer": "D",
+      "optionRates": {
+        "A": 12.08,
+        "B": 13.82,
+        "C": 14.38,
+        "D": 59.35
+      },
+      "examImg": "public/exam_imgs/115_Q48.png",
+      "textbookRef": "2上 Ch2 P.50~53 實驗2.2 氧氣與二氧化碳的製備",
+      "textbookPages": [
+        50,
+        52
+      ],
+      "keywords": [
+        "組別一、四通入針筒內的兩種氣體",
+        "下列何種反應來製備",
+        "雙氧水分解反應、鹽酸和碳酸鈣反應"
+      ],
+      "oneLineBreak": "實驗室製備氧氣（組別一）採用「雙氧水（過氧化氫）分解反應」，製備二氧化碳（組別四）採用「稀鹽酸和碳酸鈣（大理石）反應」。",
+      "trapAnalysis": "14.4% 選 (C)、13.8% 選 (B)，混淆了「鹽酸＋鎂帶（製備氫氣）」與「鹽酸＋碳酸鈣（製備二氧化碳）」。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 12.45,
+          "y": 26.4,
+          "w": 31.76,
+          "h": 14.32,
+          "label": "關鍵字：組別一、四通入針筒內的兩種氣體",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 55.95,
+          "y": 26.4,
+          "w": 19.33,
+          "h": 14.32,
+          "label": "關鍵字：下列何種反應來製備",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 15.3,
+          "y": 85.97,
+          "w": 33.85,
+          "h": 14.03,
+          "label": "關鍵字：雙氧水分解反應、鹽酸和碳酸鈣反應",
+          "labelPos": "top",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "115_Q49",
+      "year": 115,
+      "qNum": 49,
+      "sectionId": "2-3",
+      "difficulty": "難",
+      "passRate": 37.5,
+      "answer": "D",
+      "optionRates": {
+        "A": 14.76,
+        "B": 15.23,
+        "C": 32.0,
+        "D": 37.51
+      },
+      "examImg": "public/exam_imgs/115_Q49.png",
+      "textbookRef": "2上 Ch2 P.48 空氣中氧氣含量（約 21%）",
+      "textbookPages": [
+        48
+      ],
+      "keywords": [
+        "組別二針筒內的氧氣是否完全耗盡",
+        "消耗氣體比例",
+        "接近氧氣含量的一半"
+      ],
+      "oneLineBreak": "空氣中氧氣體積約占 21%（約 1/5）；組別二針筒內消耗氣體比例約為 10%（遠小於 21%），代表氧氣尚未耗盡，且消耗量約接近空氣中氧氣含量的一半。",
+      "trapAnalysis": "32.0% 考生誤選 (C)，未能正確比對實驗表格中組別二減少的體積比例與空氣中氧氣約占 21% 的基準值。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 49.73,
+          "y": 23.52,
+          "w": 31.76,
+          "h": 12.75,
+          "label": "關鍵字：組別二針筒內的氧氣是否完全耗盡",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 23.59,
+          "y": 36.8,
+          "w": 13.14,
+          "h": 12.75,
+          "label": "關鍵字：消耗氣體比例",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 36.04,
+          "y": 87.6,
+          "w": 19.33,
+          "h": 12.4,
+          "label": "關鍵字：接近氧氣含量的一半",
+          "labelPos": "top",
+          "manual": false
+        }
+      ]
+    }
+  ]
+}

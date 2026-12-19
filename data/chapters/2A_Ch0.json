@@ -1,0 +1,886 @@
+{
+  "chapterId": "2A_Ch0",
+  "semester": "2上",
+  "title": "進入實驗室（科學方法與變因）",
+  "textbookPdf": "2A_Ch0.pdf",
+  "stats": {
+    "totalQuestions": 13,
+    "avgPassRate": 66.9
+  },
+  "mindmap": [
+    {
+      "sectionId": "0-1",
+      "sectionTitle": "0.1 實驗室安全與常見器材操作",
+      "nodes": [
+        {
+          "id": "n1",
+          "hint": "加熱與測溫器材規範（酒精燈、溫度計）",
+          "content": "量測水溫時，溫度計應懸吊於水中且液囊「不可碰觸燒杯底部或杯壁」，亦不可拿溫度計當攪拌棒使用。酒精燈內酒精量維持 1/2～2/3，不可裝滿，熄滅時須用燈罩蓋熄。",
+          "trap": "溫度計碰觸杯底會量到受熱玻璃杯底的高溫而非真實水溫；酒精裝太滿容易溢出起火（112 Q6）。",
+          "textbookRef": "2上 Ch0 P.4~6"
+        },
+        {
+          "id": "n2",
+          "hint": "氣體收集（排水集氣法）裝置架設",
+          "content": "排水集氣法收集氣體時，產生氣體的反應瓶口須用「橡皮塞塞緊」防止氣體外洩，導氣管一端位於反應瓶液面上方（不可插入液面下），另一端伸入倒立裝滿水的集氣瓶口內。",
+          "trap": "橡皮管若插入反應瓶液面以下，產生的氣體會把液體壓出瓶外；集氣瓶口沒封好或未倒立裝滿水也無法順利集氣（111 Q42）。",
+          "textbookRef": "2上 Ch0 P.5~6"
+        }
+      ]
+    },
+    {
+      "sectionId": "0-2",
+      "sectionTitle": "0.2 科學方法與三大變因控制",
+      "nodes": [
+        {
+          "id": "n3",
+          "hint": "操縱變因、控制變因與應變變因（公平測試）",
+          "content": "一次實驗只能改變「一個」想探討的因素（操縱變因），其餘可能影響結果的條件皆須保持相同（控制變因），最後觀察量測到的變化稱為「應變變因」。設計實驗前的前處理與檢測標準化皆是為了維持控制變因一致。",
+          "trap": "若要比較某因素對結果的影響，挑出的兩組必須「只有該因素不同、其餘條件完全相同」；同時改變兩個條件的兩組無法判斷是誰造成的（111 Q12、112 Q48、114 Q38、115 Q23）。",
+          "textbookRef": "2上 Ch0 P.8~9"
+        },
+        {
+          "id": "n4",
+          "hint": "對照組、反例證偽與反駁論點的邏輯",
+          "content": "要驗證「所有 A 都是 B」這類全稱命題，找再多符合的例子也無法證明百分之百成立，只要找到「一個反例（屬於 A 但不是 B）」即可推翻。反駁特定條件論點時，應維持其他控制變因不變，只改變該宣稱條件仍能成功即可反駁。",
+          "trap": "驗證「所有刺絲胞動物都生活在海洋中」最有效的方法是「從淡水中找到一種刺絲胞動物（找反例）」，而不是在海裡找更多種（113 Q20、114 Q7）。",
+          "textbookRef": "2上 Ch0 P.12~13"
+        }
+      ]
+    },
+    {
+      "sectionId": "0-3",
+      "sectionTitle": "0.3 實驗數據判讀與圖表分析",
+      "nodes": [
+        {
+          "id": "n5",
+          "hint": "表格分組比較、比例計算與參照基準",
+          "content": "繪製實驗圖表時通常橫軸放操縱變因、縱軸放應變變因。解讀數據表時須注意「樣本總數是否相同（看發芽比例而非只看發芽顆數）」，以及是否需要以「未處理組（對照表）」做為參照基準，才能推論額外處理（如加熱或低溫）的效果。",
+          "trap": "不同品牌的種子若播種總數不同，比較發芽率必須算「發芽數 ÷ 總播種數」的比例，不可直接比發芽數（112 Q47、113 Q21、113 Q29、114 Q43、115 Q43）。",
+          "textbookRef": "2上 Ch0 P.10~13"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "111_Q12",
+      "year": 111,
+      "qNum": 12,
+      "sectionId": "0-2",
+      "difficulty": "易",
+      "passRate": 80.6,
+      "answer": "A",
+      "optionRates": {
+        "A": 80.64,
+        "B": 4.64,
+        "C": 9.31,
+        "D": 5.33
+      },
+      "examImg": "public/exam_imgs/111_Q12.png",
+      "textbookRef": "2上 Ch0 P.8~9 實驗變因與控制變因",
+      "textbookPages": [
+        8,
+        9
+      ],
+      "keywords": [
+        "不同因素對建築物破壞程度的影響",
+        "表(四)",
+        "在實驗編號1、2 中，石塊重量控制不變"
+      ],
+      "oneLineBreak": "對照表(四)各次實驗參數：實驗編號 1、2 的石塊重量相同（皆為固定值），屬於控制變因；欲探討單一變因（夾角或斜面長度）時，其他條件必須完全相同。",
+      "trapAnalysis": "9.3% 考生選 (C)，沒檢查實驗編號 2、4 除了夾角 θ 不同外，還有其他變因也跟著改變，不符合單一操縱變因原則。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 38.41,
+          "y": 11.34,
+          "w": 30.79,
+          "h": 5.66,
+          "label": "關鍵字：不同因素對建築物破壞程度的影響",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 91.24,
+          "y": 16.83,
+          "w": 6.05,
+          "h": 6.14,
+          "label": "關鍵字：表(四)",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 13.83,
+          "y": 75.88,
+          "w": 11.05,
+          "h": 5.66,
+          "label": "關鍵字：在實驗編號1、2 中，石塊重量控制不變",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "111_Q42",
+      "year": 111,
+      "qNum": 42,
+      "sectionId": "0-1",
+      "difficulty": "中",
+      "passRate": 63.6,
+      "answer": "B",
+      "optionRates": {
+        "A": 5.09,
+        "B": 63.6,
+        "C": 15.08,
+        "D": 16.1
+      },
+      "examImg": "public/exam_imgs/111_Q42.png",
+      "textbookRef": "2上 Ch0 P.5~6 實驗器材與排水集氣裝置",
+      "textbookPages": [
+        5,
+        6
+      ],
+      "keywords": [
+        "發酵裝置圖",
+        "橡皮塞的有無",
+        "橡皮管兩端的位置"
+      ],
+      "oneLineBreak": "收集發酵氣體須用橡皮塞塞緊反應瓶口防止漏氣，橡皮管在反應瓶內的一端須位於液面上方（讓氣體進入導管），另一端伸入裝滿水倒立於水槽中的集氣瓶內。",
+      "trapAnalysis": "16.1% 選 (D)、15.1% 選 (C)，忽略了橡皮管插入發酵液面下會把液體壓出，或集氣瓶口漏氣無法排水集氣。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 25.47,
+          "y": 10.28,
+          "w": 11.05,
+          "h": 5.13,
+          "label": "關鍵字：發酵裝置圖",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 63.45,
+          "y": 10.28,
+          "w": 13.12,
+          "h": 5.13,
+          "label": "關鍵字：橡皮塞的有無",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 77.95,
+          "y": 10.28,
+          "w": 17.26,
+          "h": 5.13,
+          "label": "關鍵字：橡皮管兩端的位置",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "112_Q6",
+      "year": 112,
+      "qNum": 6,
+      "sectionId": "0-1",
+      "difficulty": "易",
+      "passRate": 83.0,
+      "answer": "A",
+      "optionRates": {
+        "A": 82.97,
+        "B": 6.33,
+        "C": 8.14,
+        "D": 2.5
+      },
+      "examImg": "public/exam_imgs/112_Q6.png",
+      "textbookRef": "2上 Ch0 P.4~6 實驗器材操作與安全守則",
+      "textbookPages": [
+        4,
+        5
+      ],
+      "keywords": [
+        "改善測量水溫的方式",
+        "將溫度計懸吊在水中，不接觸杯底",
+        "拿溫度計攪拌杯中的水"
+      ],
+      "oneLineBreak": "量測加熱中燒杯水溫時，溫度計應懸吊於水中且液囊不可碰觸杯底（以免量到受熱玻璃杯底的溫度），也不可以用溫度計攪拌或將酒精燈裝滿。",
+      "trapAnalysis": "8.1% 考生選 (C) 拿溫度計攪拌，違反實驗室安全守則（玻璃溫度計易碰撞破裂，應改用玻璃棒攪拌）。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 37.9,
+          "y": 21.9,
+          "w": 19.33,
+          "h": 7.39,
+          "label": "關鍵字：改善測量水溫的方式",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 13.83,
+          "y": 38.51,
+          "w": 31.78,
+          "h": 7.39,
+          "label": "關鍵字：將溫度計懸吊在水中，不接觸杯底",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 13.73,
+          "y": 55.12,
+          "w": 21.4,
+          "h": 7.39,
+          "label": "關鍵字：拿溫度計攪拌杯中的水",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "112_Q47",
+      "year": 112,
+      "qNum": 47,
+      "sectionId": "0-3",
+      "difficulty": "中",
+      "passRate": 63.7,
+      "answer": "B",
+      "optionRates": {
+        "A": 16.21,
+        "B": 63.69,
+        "C": 8.24,
+        "D": 11.57
+      },
+      "examImg": "public/exam_imgs/112_Q47.png",
+      "textbookRef": "2上 Ch0 P.10~13 實驗數據分析與推論",
+      "textbookPages": [
+        10,
+        12
+      ],
+      "keywords": [
+        "不用添加物比使用添加物的洗滌效果好",
+        "清水直接沖洗比各種浸泡洗滌方法的效果好",
+        "比較乙、丁的結果"
+      ],
+      "oneLineBreak": "檢驗觀點是否合理時，從圖表中找出符合對應洗滌條件的組別（乙為清水浸泡、丁為添加物浸泡），發現丁組洗滌去除率優於乙組，直接推翻第一個觀點。",
+      "trapAnalysis": "16.2% 考生選 (A) 比較乙、丙，沒看清各組別對應的洗滌方式與數值大小方向。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 33.74,
+          "y": 28.14,
+          "w": 35.9,
+          "h": 9.78,
+          "label": "關鍵字：不用添加物比使用添加物的洗滌效果好",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 13.03,
+          "y": 38.31,
+          "w": 40.05,
+          "h": 9.78,
+          "label": "關鍵字：清水直接沖洗比各種浸泡洗滌方法的效果好",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 13.73,
+          "y": 68.82,
+          "w": 17.26,
+          "h": 9.78,
+          "label": "關鍵字：比較乙、丁的結果",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "112_Q48",
+      "year": 112,
+      "qNum": 48,
+      "sectionId": "0-2",
+      "difficulty": "易",
+      "passRate": 74.2,
+      "answer": "B",
+      "optionRates": {
+        "A": 9.85,
+        "B": 74.23,
+        "C": 8.49,
+        "D": 7.13
+      },
+      "examImg": "public/exam_imgs/112_Q48.png",
+      "textbookRef": "2上 Ch0 P.8~9 控制變因與公平測試",
+      "textbookPages": [
+        8,
+        9
+      ],
+      "keywords": [
+        "前處理",
+        "浸泡相同濃度的同一種農藥",
+        "最可能為下列何者"
+      ],
+      "oneLineBreak": "要公平比較不同「洗滌方式（操縱變因）」去除農藥的效果，洗滌前所有小白菜的「農藥種類與初始濃度」必須完全一致（控制變因），故應浸泡相同濃度的同一種農藥。",
+      "trapAnalysis": "9.9% 選 (A) 不浸泡農藥則無法測洗滌去除效果；15.6% 選 (C)(D) 改變農藥種類或濃度會破壞控制變因。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 23.4,
+          "y": 25.95,
+          "w": 6.9,
+          "h": 14.07,
+          "label": "關鍵字：前處理",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 24.09,
+          "y": 55.24,
+          "w": 25.55,
+          "h": 14.07,
+          "label": "關鍵字：浸泡相同濃度的同一種農藥",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 31.69,
+          "y": 25.95,
+          "w": 17.26,
+          "h": 14.07,
+          "label": "關鍵字：最可能為下列何者",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "113_Q20",
+      "year": 113,
+      "qNum": 20,
+      "sectionId": "0-2",
+      "difficulty": "中",
+      "passRate": 57.0,
+      "answer": "C",
+      "optionRates": {
+        "A": 3.92,
+        "B": 6.29,
+        "C": 56.99,
+        "D": 32.66
+      },
+      "examImg": "public/exam_imgs/113_Q20.png",
+      "textbookRef": "2上 Ch0 P.12~13 科學推論與反例驗證",
+      "textbookPages": [
+        12,
+        13
+      ],
+      "keywords": [
+        "所有刺絲胞動物都生活在海洋中",
+        "驗證",
+        "從淡水中找到一種刺絲胞動物"
+      ],
+      "oneLineBreak": "要驗證「所有」刺絲胞動物都住在海洋中，在海裡找再多種都無法證明沒有例外；只要「從淡水中找到一種刺絲胞動物（例如水螅）」就能立刻推翻該說法。",
+      "trapAnalysis": "高達 32.7% 考生誤選 (D)「從海洋中找到很多種」，落入確認偏誤，忘了全稱命題要靠「尋找反例」來檢驗是否成立！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 62.23,
+          "y": 21.11,
+          "w": 29.69,
+          "h": 10.75,
+          "label": "關鍵字：所有刺絲胞動物都生活在海洋中",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 63.02,
+          "y": 32.3,
+          "w": 4.83,
+          "h": 10.75,
+          "label": "關鍵字：驗證",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 14.06,
+          "y": 77.0,
+          "w": 27.62,
+          "h": 10.75,
+          "label": "關鍵字：從淡水中找到一種刺絲胞動物",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "113_Q21",
+      "year": 113,
+      "qNum": 21,
+      "sectionId": "0-3",
+      "difficulty": "易",
+      "passRate": 76.7,
+      "answer": "A",
+      "optionRates": {
+        "A": 76.7,
+        "B": 9.96,
+        "C": 7.96,
+        "D": 5.28
+      },
+      "examImg": "public/exam_imgs/113_Q21.png",
+      "textbookRef": "2上 Ch0 P.10~11 實驗數據表格分析",
+      "textbookPages": [
+        10,
+        11
+      ],
+      "keywords": [
+        "發芽的種子數",
+        "表(五)",
+        "甲、乙兩品牌的發芽比例相等"
+      ],
+      "oneLineBreak": "計算表(五)各品牌「發芽比例＝發芽種子數 ÷ 播種總數」：甲、乙兩品牌雖然播種總數與發芽數不同，但換算後的發芽比例相等，故 (A) 最合理。",
+      "trapAnalysis": "10.0% 考生選 (B)、8.0% 選 (C)，只看發芽顆數的絕對值而忘了除以各品牌播種的總種子數。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 36.68,
+          "y": 30.77,
+          "w": 13.12,
+          "h": 5.02,
+          "label": "關鍵字：發芽的種子數",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 11.31,
+          "y": 35.63,
+          "w": 6.21,
+          "h": 5.45,
+          "label": "關鍵字：表(五)",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 14.17,
+          "y": 78.84,
+          "w": 27.64,
+          "h": 5.02,
+          "label": "關鍵字：甲、乙兩品牌的發芽比例相等",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "113_Q29",
+      "year": 113,
+      "qNum": 29,
+      "sectionId": "0-3",
+      "difficulty": "中",
+      "passRate": 63.2,
+      "answer": "D",
+      "optionRates": {
+        "A": 7.59,
+        "B": 9.52,
+        "C": 19.53,
+        "D": 63.21
+      },
+      "examImg": "public/exam_imgs/113_Q29.png",
+      "textbookRef": "2上 Ch0 P.10~13 對照參照與數據推論",
+      "textbookPages": [
+        10,
+        13
+      ],
+      "keywords": [
+        "靜置一段時間或加熱能否降低餘氯量",
+        "表(七)和表(八)",
+        "以表(七)數據做為參照"
+      ],
+      "oneLineBreak": "表(七)為常溫靜置對照組、表(八)為加熱實驗組；單看表(八)無法排除單純時間流逝的影響，必須以表(七)數據作為參照，才能判斷「加熱」是否真的能降低餘氯量。",
+      "trapAnalysis": "19.5% 考生選 (C)，在沒有 10℃ 實驗數據的情況下過度外推結論（違反科學實證原則）。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 36.16,
+          "y": 19.08,
+          "w": 33.83,
+          "h": 6.35,
+          "label": "關鍵字：靜置一段時間或加熱能否降低餘氯量",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 81.73,
+          "y": 18.63,
+          "w": 13.82,
+          "h": 6.89,
+          "label": "關鍵字：表(七)和表(八)",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 14.17,
+          "y": 93.01,
+          "w": 20.72,
+          "h": 6.35,
+          "label": "關鍵字：以表(七)數據做為參照",
+          "labelPos": "top",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "114_Q7",
+      "year": 114,
+      "qNum": 7,
+      "sectionId": "0-2",
+      "difficulty": "易",
+      "passRate": 77.7,
+      "answer": "B",
+      "optionRates": {
+        "A": 4.08,
+        "B": 77.7,
+        "C": 7.24,
+        "D": 10.91
+      },
+      "examImg": "public/exam_imgs/114_Q7.png",
+      "textbookRef": "2上 Ch0 P.8~9、P.12 實驗設計與反駁論點",
+      "textbookPages": [
+        8,
+        12
+      ],
+      "keywords": [
+        "只有在端午節正午時，生雞蛋才可立得起來",
+        "最適合拿來反駁上述說法",
+        "使用同一種的生雞蛋，改於聖誕節正午時"
+      ],
+      "oneLineBreak": "要反駁「只有端午節正午才能立起生雞蛋」，須維持控制變因（同一種生雞蛋、臺灣），僅改變「日期（如改於太陽直射南半球的聖誕節正午）」仍能成功立蛋，即可有力反駁。",
+      "trapAnalysis": "10.9% 考生選 (D) 仍在端午節正午立蛋，根本沒有挑戰「只有端午節才行」的論點；選 (A)(C) 則改變了生雞蛋的控制變因。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 50.67,
+          "y": 12.41,
+          "w": 19.35,
+          "h": 6.32,
+          "label": "關鍵字：只有在端午節正午時，生雞蛋才可立得起來",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 21.65,
+          "y": 38.72,
+          "w": 23.48,
+          "h": 6.32,
+          "label": "關鍵字：最適合拿來反駁上述說法",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 14.06,
+          "y": 51.86,
+          "w": 37.98,
+          "h": 6.32,
+          "label": "關鍵字：使用同一種的生雞蛋，改於聖誕節正午時",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "114_Q38",
+      "year": 114,
+      "qNum": 38,
+      "sectionId": "0-2",
+      "difficulty": "中",
+      "passRate": 40.6,
+      "answer": "C",
+      "optionRates": {
+        "A": 15.68,
+        "B": 17.19,
+        "C": 40.63,
+        "D": 26.31
+      },
+      "examImg": "public/exam_imgs/114_Q38.png",
+      "textbookRef": "2上 Ch0 P.8~9 控制變因標準化",
+      "textbookPages": [
+        8,
+        9
+      ],
+      "keywords": [
+        "檢測不同品牌、型號的產品是否符合標準",
+        "電扇樣品位置條件所做的改變",
+        "增加電扇樣品位置的控制變因"
+      ],
+      "oneLineBreak": "檢測不同品牌電扇風速時，想比較的是「品牌／型號（操縱變因）」，把電扇擺放位置與距離規定得更明確一致，目的是「增加控制變因」以減少擺放差異造成的誤差。",
+      "trapAnalysis": "高達 26.3% 考生選 (D) 誤把統一規範的檢測條件當成「操縱變因」；其實操縱變因是受測的不同電扇，固定條件一律屬於控制變因！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 30.14,
+          "y": 12.35,
+          "w": 38.33,
+          "h": 6.29,
+          "label": "關鍵字：檢測不同品牌、型號的產品是否符合標準",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 61.91,
+          "y": 18.89,
+          "w": 27.62,
+          "h": 6.29,
+          "label": "關鍵字：電扇樣品位置條件所做的改變",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 14.06,
+          "y": 86.57,
+          "w": 27.62,
+          "h": 6.29,
+          "label": "關鍵字：增加電扇樣品位置的控制變因",
+          "labelPos": "top",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "114_Q43",
+      "year": 114,
+      "qNum": 43,
+      "sectionId": "0-3",
+      "difficulty": "中",
+      "passRate": 59.3,
+      "answer": "D",
+      "optionRates": {
+        "A": 17.79,
+        "B": 10.53,
+        "C": 12.14,
+        "D": 59.34
+      },
+      "examImg": "public/exam_imgs/114_Q43.png",
+      "textbookRef": "2上 Ch0 P.10~12 實驗數據趨勢解讀",
+      "textbookPages": [
+        10,
+        12
+      ],
+      "keywords": [
+        "不同溫度對蒜頭變綠色的影響",
+        "先低溫處理，接著改在25℃放置",
+        "加快變色的速率"
+      ],
+      "oneLineBreak": "比對題組中各組溫度處理與蒜頭變綠時間數據：先經低溫處理再移至 25℃ 放置的組別，比全程維持單一溫度更快出現變綠，代表此處理會加快變色速率。",
+      "trapAnalysis": "17.8% 考生選 (A) 全程在 10℃ 變色最快，未仔細區分「低溫處理階段」與「升溫回 25℃ 後」的變色速率差異。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 29.94,
+          "y": 27.2,
+          "w": 27.62,
+          "h": 13.85,
+          "label": "關鍵字：不同溫度對蒜頭變綠色的影響",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 14.06,
+          "y": 70.48,
+          "w": 21.4,
+          "h": 13.85,
+          "label": "關鍵字：先低溫處理，接著改在25℃放置",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 45.82,
+          "y": 84.88,
+          "w": 15.19,
+          "h": 13.85,
+          "label": "關鍵字：加快變色的速率",
+          "labelPos": "top",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "115_Q23",
+      "year": 115,
+      "qNum": 23,
+      "sectionId": "0-2",
+      "difficulty": "中",
+      "passRate": 60.2,
+      "answer": "C",
+      "optionRates": {
+        "A": 3.82,
+        "B": 5.33,
+        "C": 60.24,
+        "D": 30.51
+      },
+      "examImg": "public/exam_imgs/115_Q23.png",
+      "textbookRef": "2上 Ch0 P.8~9 單一操縱變因原則",
+      "textbookPages": [
+        8,
+        9
+      ],
+      "keywords": [
+        "找出影響地板乾燥速率的變因",
+        "最不可能達到他的目的",
+        "第二組和第三組"
+      ],
+      "oneLineBreak": "要找出是「水溫」還是「加食鹽」讓地板乾得快，相互比較的兩組只能有「一個變因不同」；表(二)中第二組和第三組同時改變了水溫與是否加食鹽兩個變因，無法判斷主因。",
+      "trapAnalysis": "高達 30.5% 考生選 (D) 第二組和第四組，看表格時漏核對哪兩組同時改變了「兩個變因」。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 84.23,
+          "y": 15.91,
+          "w": 11.21,
+          "h": 8.63,
+          "label": "關鍵字：找出影響地板乾燥速率的變因",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 79.88,
+          "y": 24.89,
+          "w": 11.28,
+          "h": 8.63,
+          "label": "關鍵字：最不可能達到他的目的",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 15.2,
+          "y": 60.77,
+          "w": 15.19,
+          "h": 8.63,
+          "label": "關鍵字：第二組和第三組",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "115_Q43",
+      "year": 115,
+      "qNum": 43,
+      "sectionId": "0-3",
+      "difficulty": "中",
+      "passRate": 69.7,
+      "answer": "B",
+      "optionRates": {
+        "A": 7.89,
+        "B": 69.69,
+        "C": 14.06,
+        "D": 8.19
+      },
+      "examImg": "public/exam_imgs/115_Q43.png",
+      "textbookRef": "2上 Ch0 P.10~13 探究主題與資料分組",
+      "textbookPages": [
+        10,
+        13
+      ],
+      "keywords": [
+        "將表(三)的資料分成甲、乙兩組",
+        "東北季風迎、背風面",
+        "雨水pH 值的平均"
+      ],
+      "oneLineBreak": "觀察表(三)甲、乙兩組的分類依據（東北季風迎風面 vs. 背風面）以及呈現的量測數值（雨水 pH 值平均），即可對應出探究主題為迎背風面是否影響雨水 pH 值平均。",
+      "trapAnalysis": "14.1% 考生選 (C)，混淆了資料分組的「操縱變因（迎／背風面）」與「應變變因（雨水 pH 值平均）」。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 12.45,
+          "y": 26.4,
+          "w": 29.0,
+          "h": 14.32,
+          "label": "關鍵字：將表(三)的資料分成甲、乙兩組",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 19.45,
+          "y": 41.31,
+          "w": 19.35,
+          "h": 14.32,
+          "label": "關鍵字：東北季風迎、背風面",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 48.34,
+          "y": 56.19,
+          "w": 4.83,
+          "h": 14.32,
+          "label": "關鍵字：雨水pH 值的平均",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    }
+  ]
+}
