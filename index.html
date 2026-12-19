@@ -612,7 +612,7 @@
       color: var(--primary);
     }
 
-    /* 原題 300 DPI 圖片容器（夜間護眼柔化） */
+    /* 原題 300 DPI 圖片容器（夜間護眼柔化 + 1:1 零跑位紅筆透視層） */
     .exam-img-frame {
       background: #FFFFFF;
       border: 1px solid var(--border);
@@ -621,19 +621,68 @@
       text-align: center;
       cursor: zoom-in;
       position: relative;
-      overflow: hidden;
+      overflow: visible;
     }
-    .exam-img-frame img {
-      max-width: 100%;
+    .exam-stage {
+      position: relative;
+      display: inline-block;
+      width: 100%;
+      line-height: 0;
+      vertical-align: top;
+    }
+    .exam-stage img {
+      width: 100%;
       height: auto;
       display: block;
       margin: 0 auto;
       border-radius: 0.45rem;
       filter: var(--img-filter);
-      transition: transform 0.2s ease;
+    }
+    .hl-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: visible;
+      z-index: 4;
+    }
+    @keyframes hlFadeIn {
+      from { opacity: 0; transform: scale(0.97); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .hl-box {
+      position: absolute;
+      box-sizing: border-box;
+      pointer-events: auto;
+      animation: hlFadeIn 0.28s ease-out both;
+    }
+    .hl-box.type-clue {
+      background: rgba(220, 38, 38, 0.16);
+      border-bottom: 2px solid #DC2626;
+      border-radius: 3px;
+    }
+    .hl-box.type-answer {
+      background: rgba(21, 128, 61, 0.16);
+      border: 2px solid #15803D;
+      border-radius: 4px;
+    }
+    .hl-sync-badge {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      z-index: 8;
+      padding: 0.18rem 0.55rem;
+      border-radius: 9999px;
+      background: rgba(220, 38, 38, 0.92);
+      color: #FFFFFF;
+      font-size: 0.7rem;
+      line-height: 1.35;
+      font-weight: 800;
+      box-shadow: 0 2px 8px rgba(220, 38, 38, 0.28);
+      pointer-events: none;
+      animation: hlFadeIn 0.25s ease-out both;
     }
     .exam-img-caption {
-      margin-top: 0.4rem;
+      margin-top: 0.45rem;
       font-size: 0.74rem;
       color: #64748B;
       font-weight: 700;
@@ -1134,7 +1183,10 @@
         <button id="btn-close-lightbox" class="btn btn-sm" onclick="closeModal('modal-lightbox')">✕ 關閉放大</button>
       </div>
       <div class="lightbox-img-wrap">
-        <img id="lightbox-img" src="" alt="試題放大預覽" />
+        <div id="lightbox-stage" class="exam-stage">
+          <img id="lightbox-img" src="" alt="試題放大預覽" />
+          <div id="lightbox-hl-layer" class="hl-layer"></div>
+        </div>
       </div>
     </div>
   </div>
@@ -1727,9 +1779,40 @@
       renderQuizList();
     }
 
-    function openLightbox(src, caption) {
+    function renderHighlightsHtml(highlights, showClue, showAnswer) {
+      if (!highlights || !highlights.length) return "";
+      return highlights.filter(function (h) {
+        const t = h.type || "clue";
+        return (t === "clue" && showClue) || (t === "answer" && showAnswer);
+      }).map(function (h) {
+        const t = h.type || "clue";
+        const tipAttr = h.label ? ' title="' + escapeHtml(h.label) + '"' : "";
+        return (
+          '<div class="hl-box type-' + escapeHtml(t) + '" data-hl-id="' + escapeHtml(h.id) + '" data-hl-type="' + escapeHtml(t) + '"' + tipAttr +
+            ' style="left:' + h.x + '%; top:' + h.y + '%; width:' + h.w + '%; height:' + h.h + '%;">' +
+          '</div>'
+        );
+      }).join("");
+    }
+
+    function openLightbox(src, caption, qId) {
       document.getElementById("lightbox-img").src = src;
       document.getElementById("lightbox-caption").textContent = caption || "圖片放大預覽";
+      const lbLayer = document.getElementById("lightbox-hl-layer");
+      if (qId && currentChapter) {
+        const q = (currentChapter.questions || []).find(function (item) { return item.id === qId; });
+        const st = ensureChapterState(currentChapter);
+        const qs = q ? st.quizzes[q.id] : null;
+        if (q && qs) {
+          const showClue = !!qs.xray;
+          const showAnswer = qs.selected !== null || !!qs.showStats;
+          lbLayer.innerHTML = renderHighlightsHtml(q.highlights || [], showClue, showAnswer);
+        } else {
+          lbLayer.innerHTML = "";
+        }
+      } else {
+        lbLayer.innerHTML = "";
+      }
       openModal("modal-lightbox");
     }
 
@@ -1838,8 +1921,14 @@
               '</div>' +
             '</div>' +
 
-            '<div class="exam-img-frame" onclick="openLightbox(\'' + escapeHtml(q.examImg) + '\', \'' + q.year + ' 年會考 第 ' + q.qNum + ' 題\')">' +
-              '<img src="' + escapeHtml(q.examImg) + '" alt="' + q.year + ' 年會考第 ' + q.qNum + ' 題原題圖" loading="lazy" />' +
+            '<div class="exam-img-frame" onclick="openLightbox(\'' + escapeHtml(q.examImg) + '\', \'' + q.year + ' 年會考 第 ' + q.qNum + ' 題\', \'' + escapeHtml(q.id) + '\')">' +
+              '<div class="exam-stage" data-exam-stage="' + escapeHtml(q.id) + '">' +
+                '<img src="' + escapeHtml(q.examImg) + '" alt="' + q.year + ' 年會考第 ' + q.qNum + ' 題原題圖" loading="lazy" />' +
+                '<div class="hl-layer" data-hl-layer="' + escapeHtml(q.id) + '">' +
+                  renderHighlightsHtml(q.highlights || [], !!qs.xray, qs.selected !== null || !!qs.showStats) +
+                '</div>' +
+                (qs.xray ? '<div class="hl-sync-badge">🔍 關鍵字透視標記已同步至原圖</div>' : '') +
+              '</div>' +
               '<div class="exam-img-caption">🔍 點選試題原圖可全螢幕放大檢視（300 DPI 無損原題）</div>' +
             '</div>' +
 
