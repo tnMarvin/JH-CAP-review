@@ -1,0 +1,586 @@
+{
+  "chapterId": "3A_Ch3",
+  "semester": "3上",
+  "title": "第3章 功與能",
+  "textbookPdf": "3A_Ch3.pdf",
+  "stats": {
+    "totalQuestions": 8,
+    "avgPassRate": 53.8
+  },
+  "mindmap": [
+    {
+      "sectionId": "3-1",
+      "sectionTitle": "3.1 功與功率",
+      "nodes": [
+        {
+          "id": "n1",
+          "hint": "作功公式與不作功的三種情況",
+          "content": "功 W ＝ F × S（單位：焦耳 J ＝ N·m，或 gw·cm），其中 F 必須與位移 S 同方向（反向作負功）。三種不作功（W＝0）：外力 F＝0、位移 S＝0、或外力方向與位移方向垂直（如提書包水平走）。",
+          "trap": "在無摩擦水平面用相同外力 F 推相同距離 S，外力作功 W ＝ F × S 完全相同，因此木塊獲得的「動能」都一樣，與木塊質量 M 無關（113 Q38 高達 74.8% 考生中計）。",
+          "textbookRef": "3上 Ch3 P.62~64"
+        },
+        {
+          "id": "n2",
+          "hint": "功率的意義與單位",
+          "content": "功率 P ＝ 功 W ÷ 時間 t（單位：瓦特 W ＝ J/s），代表單位時間內所作的功，用來衡量作功的快慢。",
+          "trap": "兩台吊車把等重貨物吊到相同高度，所作的「功」相同，但花費時間越短者「功率」越大。",
+          "textbookRef": "3上 Ch3 P.64"
+        }
+      ]
+    },
+    {
+      "sectionId": "3-2",
+      "sectionTitle": "3.2 動能、位能與能量守恆",
+      "nodes": [
+        {
+          "id": "n3",
+          "hint": "動能、重力位能與彈性位能",
+          "content": "動能 K 與物體質量成正比、與速率平方成正比；重力位能 U ＝ m × g × h，與物體質量及高度差成正比；彈性位能與彈性體形變量有關。",
+          "trap": "自由落體不計空氣阻力時，落下高度越大，重力位能轉換成的動能越多，著地速度就越快，與水滴大小或質量無關（115 Q46）。",
+          "textbookRef": "3上 Ch3 P.65~69"
+        },
+        {
+          "id": "n4",
+          "hint": "力學能守恆定律",
+          "content": "若只受重力或彈力作用（不計摩擦力與空氣阻力），動能與位能可互相轉換，但總和「力學能（K＋U）」保持不變。由靜止滑下的小球，到達另一端最高點（動能為 0）時，高度必與出發高度相同。",
+          "trap": "半圓形軌道兩端高度雖只有 0.5 m，但小球從 1.0 m 高處自由落下，衝出軌道後最高仍可回到 1.0 m 高處（112 Q19）。",
+          "textbookRef": "3上 Ch3 P.70~72"
+        }
+      ]
+    },
+    {
+      "sectionId": "3-3",
+      "sectionTitle": "3.3 槓桿原理與靜力平衡",
+      "nodes": [
+        {
+          "id": "n5",
+          "hint": "力矩定義與合力矩方向",
+          "content": "力矩＝作用力 F × 力臂 d（轉軸到作用線的垂直距離）。同方向轉動（皆順時鐘或皆逆時鐘）的力矩相加；反方向相減。槓桿達靜力平衡需同時滿足「合力＝0」且「合力矩＝0」。",
+          "trap": "槓桿兩側施大小相等、方向相反的力，兩力雖合力為 0，但造成的轉動方向「相同（都是逆時鐘或都是順時鐘）」，合力矩要相加而非相減（111 Q33 近三成考生誤選合力矩為 0）。",
+          "textbookRef": "3上 Ch3 P.73~79"
+        }
+      ]
+    },
+    {
+      "sectionId": "3-4",
+      "sectionTitle": "3.4 簡單機械",
+      "nodes": [
+        {
+          "id": "n6",
+          "hint": "簡單機械省力不省功原則與動滑輪",
+          "content": "槓桿、滑輪、輪軸、斜面皆可改變施力大小或方向，但皆「不能省功（F施 × S施 ＝ F抗 × S抗）」。理想動滑輪省力一半、費時（拉繩距離為物體上升高度的 2 倍）。",
+          "trap": "實際使用動滑輪時，彈簧秤拉力還需額外支撐「動滑輪本身的重量」，因此 F-M 圖延長線不會通過原點；算拉力作功時直接用「圖上實際拉力 F × 拉繩移動距離 S」（114 Q47、Q48）。",
+          "textbookRef": "3上 Ch3 P.80~86"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "111_Q2",
+      "year": 111,
+      "qNum": 2,
+      "sectionId": "3-2",
+      "difficulty": "易",
+      "passRate": 88.3,
+      "answer": "C",
+      "optionRates": {
+        "A": 7.54,
+        "B": 1.97,
+        "C": 88.26,
+        "D": 2.18
+      },
+      "examImg": "public/exam_imgs/111_Q2.png",
+      "textbookRef": "3上 Ch3 P.67~71 重力位能與功能轉換",
+      "textbookPages": [
+        67,
+        68,
+        71
+      ],
+      "keywords": [
+        "從樹上掉落到地面",
+        "速率逐漸增加",
+        "何種能量減少"
+      ],
+      "oneLineBreak": "蓮霧由高處掉落，高度降低代表「重力位能減少」，速率增加代表轉換成「動能增加」，故選 (C) 重力位能。",
+      "trapAnalysis": "少數（7.5%）考生選 (A) 動能，沒有看清楚題目問的是「何種能量減少」而非增加。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 27.57,
+          "y": 24.01,
+          "w": 17.26,
+          "h": 11.98,
+          "label": "關鍵字：從樹上掉落到地面",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 68.02,
+          "y": 24.01,
+          "w": 13.14,
+          "h": 11.98,
+          "label": "關鍵字：速率逐漸增加",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 11.0,
+          "y": 36.49,
+          "w": 13.12,
+          "h": 11.98,
+          "label": "關鍵字：何種能量減少",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "111_Q33",
+      "year": 111,
+      "qNum": 33,
+      "sectionId": "3-3",
+      "difficulty": "難",
+      "passRate": 32.0,
+      "answer": "A",
+      "optionRates": {
+        "A": 32.0,
+        "B": 13.2,
+        "C": 24.99,
+        "D": 29.69
+      },
+      "examImg": "public/exam_imgs/111_Q33.png",
+      "textbookRef": "3上 Ch3 P.74~75 力矩與合力矩",
+      "textbookPages": [
+        74,
+        75
+      ],
+      "keywords": [
+        "轉軸O1 點在槓桿中央",
+        "距O1 點兩側20 cm 處",
+        "距O2 點40 cm 處"
+      ],
+      "oneLineBreak": "圖(十七)左力向上、右力向下，對中心轉軸 O₁ 皆產生「順時鐘」力矩，同向相加得 L₁ ＝ 20F＋20F ＝ 40F；圖(十八)單力產生 L₂ ＝ 40F，故 L₁ ＝ L₂。",
+      "trapAnalysis": "高達 29.7% 考生選 (D) L₁＝0，把「兩力方向相反（合力為 0）」誤以為「力矩抵銷」；另有 25.0% 選 (C)，只算了單側 20F 而漏加另一側。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 21.33,
+          "y": 17.66,
+          "w": 4.83,
+          "h": 8.81,
+          "label": "關鍵字：轉軸O1 點在槓桿中央",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 48.94,
+          "y": 17.66,
+          "w": 2.76,
+          "h": 8.81,
+          "label": "關鍵字：距O1 點兩側20 cm 處",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 13.05,
+          "y": 36.01,
+          "w": 2.76,
+          "h": 8.81,
+          "label": "關鍵字：距O2 點40 cm 處",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "112_Q19",
+      "year": 112,
+      "qNum": 19,
+      "sectionId": "3-2",
+      "difficulty": "中",
+      "passRate": 62.5,
+      "answer": "C",
+      "optionRates": {
+        "A": 6.78,
+        "B": 24.06,
+        "C": 62.49,
+        "D": 6.56
+      },
+      "examImg": "public/exam_imgs/112_Q19.png",
+      "textbookRef": "3上 Ch3 P.70~71 力學能守恆",
+      "textbookPages": [
+        70,
+        71
+      ],
+      "keywords": [
+        "距水平桌面高度1.0 m 處",
+        "不計任何摩擦力或阻力",
+        "最高點時的動能為0"
+      ],
+      "oneLineBreak": "不計摩擦力與阻力時「力學能守恆」：出發點與最高點的動能皆為 0，因此重力位能必相等，最高點距桌面高度必等於原出發高度 1.0 m。",
+      "trapAnalysis": "24.1% 考生選 (B) 0.5 m，誤以為小球滑到軌道出口（0.5 m）就會立刻停下來，忘了它離開軌道時仍有向上的速度與動能，會繼續上衝至 1.0 m。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 45.63,
+          "y": 18.35,
+          "w": 15.19,
+          "h": 6.36,
+          "label": "關鍵字：距水平桌面高度1.0 m 處",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 47.04,
+          "y": 24.97,
+          "w": 11.05,
+          "h": 6.36,
+          "label": "關鍵字：不計任何摩擦力或阻力",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 46.46,
+          "y": 31.58,
+          "w": 17.26,
+          "h": 6.36,
+          "label": "關鍵字：最高點時的動能為0",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "113_Q38",
+      "year": 113,
+      "qNum": 38,
+      "sectionId": "3-1",
+      "difficulty": "難",
+      "passRate": 25.2,
+      "answer": "D",
+      "optionRates": {
+        "A": 11.58,
+        "B": 20.34,
+        "C": 42.73,
+        "D": 25.2
+      },
+      "examImg": "public/exam_imgs/113_Q38.png",
+      "textbookRef": "3上 Ch3 P.62、P.70 作功與動能轉換",
+      "textbookPages": [
+        62,
+        70
+      ],
+      "keywords": [
+        "無摩擦力的水平面",
+        "水平外力F 推動此木塊",
+        "所作的功完全轉換為木塊的動能"
+      ],
+      "oneLineBreak": "木塊獲得的動能＝外力作功 W ＝ F × S！兩人只改變木塊質量 M，但 F 與 S 都沒變，外力作功完全不變，因此動能都維持原樣，兩人皆不合理。",
+      "trapAnalysis": "42.7% 考生選 (C) 只有小華合理、20.3% 選 (B) 只有小明合理，都掉進只看動能公式中單一變因（質量或速度）的陷阱，忘了直接從「功＝能量轉換（W ＝ F × S）」一秒破題！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 26.68,
+          "y": 10.4,
+          "w": 17.28,
+          "h": 5.3,
+          "label": "關鍵字：無摩擦力的水平面",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 20.19,
+          "y": 15.92,
+          "w": 11.05,
+          "h": 5.3,
+          "label": "關鍵字：水平外力F 推動此木塊",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 27.88,
+          "y": 21.42,
+          "w": 11.05,
+          "h": 5.3,
+          "label": "關鍵字：所作的功完全轉換為木塊的動能",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "114_Q47",
+      "year": 114,
+      "qNum": 47,
+      "sectionId": "3-4",
+      "difficulty": "中",
+      "passRate": 41.5,
+      "answer": "B",
+      "optionRates": {
+        "A": 29.17,
+        "B": 41.54,
+        "C": 21.4,
+        "D": 7.58
+      },
+      "examImg": "public/exam_imgs/114_Q47.png",
+      "textbookRef": "3上 Ch3 P.62、P.82~83 動滑輪與作功",
+      "textbookPages": [
+        62,
+        82,
+        83
+      ],
+      "keywords": [
+        "砝碼質量為200 g",
+        "提高10 cm",
+        "彈簧秤拉力所作的功"
+      ],
+      "oneLineBreak": "由題組圖(二十九)查出 200 g 砝碼對應的實際彈簧秤拉力 F ＝ 150 gw，且彈簧秤向上移動距離 S ＝ 10 cm，故作功 W ＝ 150 × 10 ＝ 1500 gw·cm。",
+      "trapAnalysis": "29.2% 考生選 (A) 1000 gw·cm，沒查圖(二十九)就直接套用理想動滑輪「F＝200÷2＝100 gw」或拿砝碼重 200 × 上升 5 cm，忽略了動滑輪本身重量（100 gw）也被拉高了！",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 19.58,
+          "y": 25.24,
+          "w": 11.05,
+          "h": 12.85,
+          "label": "關鍵字：砝碼質量為200 g",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 13.88,
+          "y": 37.68,
+          "w": 3.22,
+          "h": 13.95,
+          "label": "關鍵字：提高10 cm",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 43.8,
+          "y": 38.61,
+          "w": 19.33,
+          "h": 12.85,
+          "label": "關鍵字：彈簧秤拉力所作的功",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "114_Q48",
+      "year": 114,
+      "qNum": 48,
+      "sectionId": "3-4",
+      "difficulty": "中",
+      "passRate": 53.9,
+      "answer": "D",
+      "optionRates": {
+        "A": 6.19,
+        "B": 13.53,
+        "C": 26.09,
+        "D": 53.85
+      },
+      "examImg": "public/exam_imgs/114_Q48.png",
+      "textbookRef": "3上 Ch3 P.82~83 動滑輪原理",
+      "textbookPages": [
+        82,
+        83
+      ],
+      "keywords": [
+        "與縱軸F 交點不是原點",
+        "不考慮摩擦力",
+        "交點不是原點的原因"
+      ],
+      "oneLineBreak": "不掛砝碼（M＝0）時，圖(二十九)延長線交縱軸於 F＝50 gw，這是因為動滑輪本身有重量（100 gw），拉繩仍須負擔一半的動滑輪重。",
+      "trapAnalysis": "26.1% 考生選 (C)，混淆了彈簧秤與動滑輪的角色：彈簧秤秤鉤拉的是「掛在下面的動滑輪＋砝碼」，並非彈簧秤自身重量。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 46.51,
+          "y": 36.36,
+          "w": 13.12,
+          "h": 12.1,
+          "label": "關鍵字：與縱軸F 交點不是原點",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 25.79,
+          "y": 36.36,
+          "w": 13.12,
+          "h": 12.1,
+          "label": "關鍵字：不考慮摩擦力",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 54.79,
+          "y": 36.36,
+          "w": 11.05,
+          "h": 12.1,
+          "label": "關鍵字：交點不是原點的原因",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "115_Q22",
+      "year": 115,
+      "qNum": 22,
+      "sectionId": "3-3",
+      "difficulty": "中",
+      "passRate": 62.7,
+      "answer": "D",
+      "optionRates": {
+        "A": 12.69,
+        "B": 10.27,
+        "C": 14.27,
+        "D": 62.66
+      },
+      "examImg": "public/exam_imgs/115_Q22.png",
+      "textbookRef": "3上 Ch3 P.76~78 槓桿原理實驗",
+      "textbookPages": [
+        76,
+        78
+      ],
+      "keywords": [
+        "論點一",
+        "論點二",
+        "實驗四"
+      ],
+      "oneLineBreak": "論點二只討論「兩側同距離掛同質量」的平衡條件；實驗四兩側距離不同（左 10 cm、5 cm 各掛 1 個，右 5 cm 掛 2 個）卻仍能水平平衡，屬於超出論點二適用範圍的現象，故無法用論點二說明。",
+      "trapAnalysis": "14.3% 考生選 (C) 證明論點二不正確，忽略了論點二的前提（同距離、同質量）並未被實驗四推翻，而是論點二涵蓋範圍不夠完整（尚未納入「力矩＝力×力臂」）。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 44.12,
+          "y": 12.62,
+          "w": 6.99,
+          "h": 4.37,
+          "label": "關鍵字：論點一",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 73.68,
+          "y": 12.62,
+          "w": 6.97,
+          "h": 4.37,
+          "label": "關鍵字：論點二",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 90.57,
+          "y": 12.62,
+          "w": 6.98,
+          "h": 4.37,
+          "label": "關鍵字：實驗四",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    },
+    {
+      "id": "115_Q46",
+      "year": 115,
+      "qNum": 46,
+      "sectionId": "3-2",
+      "difficulty": "中",
+      "passRate": 64.4,
+      "answer": "C",
+      "optionRates": {
+        "A": 7.4,
+        "B": 17.66,
+        "C": 64.38,
+        "D": 10.23
+      },
+      "examImg": "public/exam_imgs/115_Q46.png",
+      "textbookRef": "3上 Ch3 P.68、P.71 重力位能與力學能守恆",
+      "textbookPages": [
+        68,
+        71
+      ],
+      "keywords": [
+        "以不同的速度，衝擊石英板",
+        "不考慮空氣阻力",
+        "調整下列哪一項實驗條件"
+      ],
+      "oneLineBreak": "不計空氣阻力時，自由落下著地速度只與「落下高度（重力位能轉換成動能）」有關，與水滴質量、大小或溫度無關，故應調整針頭高度。",
+      "trapAnalysis": "17.7% 考生選 (B) 改變水滴直徑與重量，誤以為越重的水滴自由落下時速度越快，忘了不計空氣阻力時所有物體重力加速度皆相同。",
+      "highlights": [
+        {
+          "id": "h1",
+          "type": "clue",
+          "x": 31.46,
+          "y": 22.98,
+          "w": 25.96,
+          "h": 12.46,
+          "label": "關鍵字：以不同的速度，衝擊石英板",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h2",
+          "type": "clue",
+          "x": 73.68,
+          "y": 22.98,
+          "w": 15.43,
+          "h": 12.46,
+          "label": "關鍵字：不考慮空氣阻力",
+          "labelPos": "bottom",
+          "manual": false
+        },
+        {
+          "id": "h3",
+          "type": "clue",
+          "x": 20.73,
+          "y": 35.95,
+          "w": 11.05,
+          "h": 12.46,
+          "label": "關鍵字：調整下列哪一項實驗條件",
+          "labelPos": "bottom",
+          "manual": false
+        }
+      ]
+    }
+  ]
+}
